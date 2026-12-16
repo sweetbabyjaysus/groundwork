@@ -4,7 +4,7 @@ slug: "jp-nagoya-aichi-budokan"
 country: "JP"
 city: "Nagoya"
 address: "1-1-4 Maruike-cho, Minato-ku, Nagoya, Aichi 455-0078"
-coords: "35.11744,136.86982"   # Google Places, 2026-11-10
+coords: "35.11744,136.86982"
 maps_link: "https://www.google.com/maps/search/?api=1&query=%E6%84%9B%E7%9F%A5%E7%9C%8C%E6%AD%A6%E9%81%93%E9%A4%A8&query_place_id=ChIJHSmAttZ5A2ARGIJTy0az08Q"
 place_id: "ChIJHSmAttZ5A2ARGIJTy0az08Q"
 federations: [IBJJF]
@@ -12,9 +12,8 @@ events: [ibjjf-japanese-national-2026, ibjjf-japanese-national-nogi-2026, ibjjf-
 nearest_airport: "NGO (Chubu Centrair)"
 currency: "JPY"
 timezone: "Asia/Tokyo"
-last_full_review: ""   # set on first [V] pass
 verification_summary: {V: 62, S: 79, U: 33}
-fx: {pair: JPY/USD, rate: 0.006276, date: 2026-11-27}   # Yahoo Finance USD/JPY close 159.33
+fx: {pair: JPY/USD, rate: 0.006276, date: 2026-11-27}
 ---
 
 # Aichi Prefectural Budokan, Nagoya
@@ -696,7 +695,7 @@ USD at 159.33 yen and 33.92 baht to the dollar, 27 Nov 2026. [S] (2026-11-27)
 | 2026-11-10 | Address, station, bus, parking | S | [Aichi Prefecture, Budokan page](https://www.pref.aichi.jp/soshiki/unei-shien/18-ag-pg-aichikenbudoukan.html); [Nagoya City access PDF](https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/052/339/aichikenbudokan.pdf) |
 | 2026-11-10 | Arena count, seating | S | [Aichi Now guidebook](https://www.aichinow.pref.aichi.jp/en/show/data/guidebook/298/0/) |
 | 2026-11-10 | Asian Games use | S | [OCA news](https://oca.asia/news/7349-martial-arts-culture-will-shine-through-at-aichi-budokan.html) |
-| 2026-11-10 | Weigh-in rules, gi check | S | IBJJF Rules v6.1 (Jun 2024) + 2024 Update Guide. `reference/ibjjf/` |
+| 2026-11-10 | Weigh-in rules, gi check | S | IBJJF Rules v6.1 (Jun 2024) and the IBJJF 2024 Update Guide |
 | 2026-11-10 | Airport train time | S | [Nagoya Concierge, Centrair access](https://www.nagoya-info.jp/access/centrair/) |
 | 2026-11-10 | Coords, place_id, Maps link | S | Google Places API (New) |
 | 2026-11-10 | Ratings, hours, reviews for all picks (5 ja Google reviews each) | S | Google Places API (New) |
@@ -720,4 +719,4 @@ USD at 159.33 yen and 33.92 baht to the dollar, 27 Nov 2026. [S] (2026-11-27)
 | 2026-11-27 | Recovery: tattoo-OK lists | S | [kurrimor.com comparison](https://kurrimor.com/nagoya-saunahikaku/) (older post), [Tattoo GO Nakamura-ku](https://en.tattoo-go.in/area/%E6%84%9B%E7%9F%A5%E7%9C%8C/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E6%9D%91%E5%8C%BA), [tattoo-ja.com](https://tattoo-ja.com/en/facility/hot-spring/1832f580-67c5-4ce6-a102-51efb1a1e861), [nifty onsen tattoo OK](https://onsen.nifty.com/ft-irezumi/aichi/), [japanesefestival.net](https://japanesefestival.net/nagoya/onsen-in-nagoya-city/) (ja, en) |
 | 2026-11-27 | Recovery: places, hours, ratings, walk times, 5 reviews each | S | Google Places API (ja), Google Routes API (WALK) |
 | 2026-11-25 | Canal Resort entry price | S | [Sauna Ikitai](https://sauna-ikitai.com/saunas/2549) via search |
-| 2026-11-10 | Ride times, bus routes, taxi fare, Canal Resort rules/shuttle | U | Planning chat 2026-10/11. `reference/methodology/hotel-selection.md` §8 |
+| 2026-11-10 | Ride times, bus routes, taxi fare, Canal Resort rules/shuttle | U | Our trip planning notes, Oct–Nov 2026 |

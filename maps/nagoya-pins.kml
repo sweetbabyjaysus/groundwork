@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Groundwork: Nagoya — Aichi Budokan, Dec 2026</name>
 <Folder><name>Venue</name>
-<Placemark><name>Aichi Budokan</name><description>IBJJF Japanese National gi/no-gi 3–4 Dec, Masters Asia 4–6 Dec. Weigh-in at the mat before your first match.</description><Point><coordinates>136.86982,35.11744,0</coordinates></Point></Placemark>
+<Placemark><name>Aichi Budokan</name><description>IBJJF Japanese National gi/no-gi 3–4 Dec, Masters Asia 4–6 Dec. Weigh-in at the registration desk before your first match.</description><Point><coordinates>136.86982,35.11744,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>Stations</name>
 <Placemark><name>Kohoku Stn (Aonami Line)</name><description>13-min walk to the venue. FamilyMart here is the last shop.</description><Point><coordinates>136.86272,35.1145,0</coordinates></Point></Placemark>
