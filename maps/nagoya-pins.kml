@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Groundwork: Nagoya — Aichi Budokan, Dec 2026</name>
+<Folder><name>Venue</name>
+<Placemark><name>Aichi Budokan</name><description>IBJJF Japanese National gi/no-gi 3–4 Dec, Masters Asia 4–6 Dec. Weigh-in at the mat before your first match.</description><Point><coordinates>136.86982,35.11744,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Stations</name>
+<Placemark><name>Kohoku Stn (Aonami Line)</name><description>13-min walk to the venue. FamilyMart here is the last shop.</description><Point><coordinates>136.86272,35.1145,0</coordinates></Point></Placemark>
+<Placemark><name>Nagoya Stn</name><description>Aonami Line platforms on the west (Taiko-dori) side; ~12 min to Kohoku.</description><Point><coordinates>136.88154,35.17092,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Hotels</name>
+<Placemark><name>Daiwa Roynet Taiko-dori</name><description></description><Point><coordinates>136.88057,35.16765,0</coordinates></Point></Placemark>
+<Placemark><name>Sotetsu Fresa Inn</name><description></description><Point><coordinates>136.87991,35.16786,0</coordinates></Point></Placemark>
+<Placemark><name>APA Ekimae Kita</name><description></description><Point><coordinates>136.87905,35.17303,0</coordinates></Point></Placemark>
+<Placemark><name>APA Ekimae Minami</name><description></description><Point><coordinates>136.87877,35.16762,0</coordinates></Point></Placemark>
+<Placemark><name>Hotel Resol</name><description></description><Point><coordinates>136.88651,35.17198,0</coordinates></Point></Placemark>
+<Placemark><name>Nagoya Kanayama Hotel</name><description></description><Point><coordinates>136.90282,35.14352,0</coordinates></Point></Placemark>
+<Placemark><name>Meitetsu Inn Kanayama Annex</name><description></description><Point><coordinates>136.90096,35.14513,0</coordinates></Point></Placemark>
+<Placemark><name>Livemax Kanayama</name><description></description><Point><coordinates>136.89839,35.1428,0</coordinates></Point></Placemark>
+<Placemark><name>APA Fushimi Ekikita</name><description></description><Point><coordinates>136.89931,35.17088,0</coordinates></Point></Placemark>
+<Placemark><name>Hotel Watergate</name><description></description><Point><coordinates>136.87864,35.09722,0</coordinates></Point></Placemark>
+<Placemark><name>Dormy Inn Premium Sakae</name><description></description><Point><coordinates>136.90122,35.16926,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Saunas</name>
+<Placemark><name>Canal Resort</name><description>Hot-spring super sento, 24-min walk from the venue. ¥900 weekdays / ¥1,000 weekends.</description><Point><coordinates>136.87841,35.11888,0</coordinates></Point></Placemark>
+<Placemark><name>Sauna Monkey</name><description>Men only (ladies&#x27; and tattoo days exist). 09:00–24:00.</description><Point><coordinates>136.88719,35.16766,0</coordinates></Point></Placemark>
+<Placemark><name>SENSE sauna</name><description>Near Nagoya Station. 09:00–24:00. Check gender/tattoo rules.</description><Point><coordinates>136.88733,35.17346,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Food</name>
+<Placemark><name>Shinpachi Shokudo</name><description>Grilled-fish set meals from 07:00 — cut-day breakfast.</description><Point><coordinates>136.87955,35.16965,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Training</name>
+<Placemark><name>Impacto BJJ</name><description>Gym 30-min walk from the venue. Ask about visitor policy and mat fee.</description><Point><coordinates>136.88598,35.11701,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

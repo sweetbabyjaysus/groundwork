@@ -1,0 +1,14 @@
+# Groundwork: Nagoya
+
+> Field notes for competitors. A guide to Aichi Prefectural Budokan in Nagoya, Japan, written from the IBJJF events we covered there on 3–6 December 2026 (Japanese National gi and no-gi, and Master International Asia). It covers the weigh-in rules, a fight-day plan, getting there, where to stay, what to eat around a weight cut, saunas, open mats, costs and the weather.
+
+Every fact carries a tag: [V] verified in person, [S] sourced, with a date, and [U] not confirmed yet. Prices are in yen, then US dollars (USD at the rate of 2026-11-27). Locations are Google Maps links with place IDs.
+
+## Guide
+- [Aichi Prefectural Budokan (愛知県武道館): full guide (Markdown)](jp-nagoya-aichi-budokan.md): the fight-day plan and every section as plain records. Paste it into your own AI.
+- [All pins on Google Maps (My Maps)](https://www.google.com/maps/d/viewer?mid=1vFNCG9-deKiFc9sPA1jYwZRoe4ODrbM): venue, stations, hotels, saunas, food, gyms.
+
+## Events
+- Japanese National IBJJF Jiu-Jitsu Championship 2026: 2026-12-03 (gi): https://ibjjf.com/events/japanese-national-ibjjf-jiu-jitsu-championship-2026
+- Japanese National IBJJF Jiu-Jitsu No-Gi Championship 2026: 2026-12-04 (no-gi): https://ibjjf.com/events/japanese-national-ibjjf-jiu-jitsu-no-gi-championship-2026
+- Master International Jiu-Jitsu Championship – Asia 2026: 2026-12-04/2026-12-06 (gi): https://ibjjf.com/events/master-international-jiu-jitsu-championship-asia-2026
