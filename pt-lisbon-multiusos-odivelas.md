@@ -158,7 +158,7 @@ Minimum requirements for a hotel, the same as for Nagoya:
 - [**Turim Ibéria Hotel**](https://www.google.com/maps/search/?api=1&query=Turim%20Ib%C3%A9ria%20Hotel&query_place_id=ChIJORsgCAkzGQ0RH2von46yrrE) [S] (2026-12-27)
   > Google 4.2 (1,715 reviews)
   > Av. 5 de Outubro 160, 4 min walk to Campo Pequeno
-  > Quoted €207 · US$221 a night for event week (2026-12-26)
+  > Quoted €126 · US$135 a night for event week (2026-12-27)
   > Continente [3 min](https://www.google.com/maps/search/?api=1&query=Continente%20Bom%20Dia&query_place_id=ChIJS3u6j9JkJA0R2NGNRiYDagE) · Pingo Doce [4 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Avenida%205%20de%20Outubro&query_place_id=ChIJ16IbdwkzGQ0RIcNk_7KNyyo) · Lidl [7 min](https://www.google.com/maps/search/?api=1&query=Lidl&query_place_id=ChIJsZKyzIUzGQ0RtcCzfJqn-b8)
   > Self-service laundry [8 min](https://www.google.com/maps/search/?api=1&query=Speed%20Queen%20Berna%20Lavandaria%20-Self-service%20laundry&query_place_id=ChIJORzFy3QzGQ0RwRggs2zNOyE), open 07:00–23:00
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
@@ -500,7 +500,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
 | 2026-12-27 | Coords, place IDs, ratings, hours, phones | S | Google Places API (New) |
 | 2026-12-27 | Travel times, for 14 Jan 2027 | S | Google Routes API, transit and traffic-aware driving |
 | 2026-12-27 | Reviews: 10 per hotel and restaurant (Portuguese and English), 5 per spa, gym and old-centre hotel | S | Google Places API (New) |
-| 2026-12-26 | Hotel quotes for event dates | S | Booking sites, read on the day shown |
+| 2026-12-26, 2026-12-27 | Hotel quotes for event dates | S | Booking sites, read on the day shown |
 | 2026-12-27 | Metro hours, frequency, bank cards | S | [Metropolitano de Lisboa](https://www.metrolisboa.pt/en/metro-bank-card/) |
 | 2026-12 | Metro fares for 2027 | S | lisboasecreta.co |
 | 2026-10 | Airport taxi fares | S | [DECO PROteste](https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/taxis-com-tarifa-fixa-aeroporto-lisboa) |
