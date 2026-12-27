@@ -12,6 +12,7 @@ events: [ibjjf-japanese-national-2026, ibjjf-japanese-national-nogi-2026, ibjjf-
 nearest_airport: "NGO (Chubu Centrair)"
 currency: "JPY"
 timezone: "Asia/Tokyo"
+last_updated: 2026-12-16
 verification_summary: {V: 62, S: 79, U: 33}
 fx: {pair: JPY/USD, rate: 0.006276, date: 2026-11-27}
 ---
