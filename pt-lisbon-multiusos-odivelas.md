@@ -1,0 +1,517 @@
+---
+venue: "Pavilhão Multiusos de Odivelas"
+slug: "pt-lisbon-multiusos-odivelas"
+country: "PT"
+city: "Lisbon"
+address: "Alameda do Porto Pinheiro, 2675-668 Odivelas"
+coords: "38.79046,-9.18704"
+maps_link: "https://www.google.com/maps/search/?api=1&query=Pavilh%C3%A3o%20Multiusos%20de%20Odivelas&query_place_id=ChIJ8yKVUqsyGQ0R1mQllj3UHtw"
+place_id: "ChIJ8yKVUqsyGQ0R1mQllj3UHtw"
+federations: [IBJJF]
+events: [ibjjf-european-2027]
+nearest_airport: "LIS (Lisbon Humberto Delgado)"
+currency: "EUR"
+timezone: "Europe/Lisbon"
+last_updated: 2026-12-27
+verification_summary: {V: 0, S: 98, U: 13}
+fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
+---
+
+# Pavilhão Multiusos de Odivelas, Lisbon
+
+The Europeans are not in central Lisbon. The hall is in Odivelas, north of the city, and it is a 26-min walk from the nearest metro station. No hotel near it meets our minimum. Sleep on the metro's yellow line, and plan how you will cover the last 2 km.
+
+We wrote this guide from research and have not checked it on site yet. Each line shows its source date, and we will update the guide through the event.
+
+## Fight-day plan
+M is the time of your first match. IBJJF publishes the final schedule and brackets on 12 January. Until then, the [pre-schedule](#s1) gives your day, not your time. The times below count back from M.
+- The night before: check your time on [Mat Call](https://matcall.app/) or the [IBJJF bracket site](https://www.bjjcompsystem.com/). Weigh yourself in your gi and belt. Then pack: [S] (2026-12-27)
+  > Government photo ID or IBJJF membership card
+  > Two gis, belt, mouthguard, slides
+  > Adult black belts: one royal blue gi and one white gi
+  > Your own food, to eat outside: IBJJF doesn't allow food in the venue
+  > Everything must pass the [uniform rules](https://ibjjf.com/uniform)
+- 4 hours before: eat a light, easy meal near your hotel. Choose mostly carbs with some protein, and keep fat, fibre and salt low. Don't try anything new. [Food](#s5) lists supermarkets and restaurants. `[U]`
+- 3 hours before: leave your hotel. By taxi, Uber or Bolt it is 16–19 min from the hotels we list, in 08:00 traffic. [S] (2026-12-27)
+- By metro and bus: take the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), then bus 736 for 3 stops to "Odivelas (B. Dr. Lima Pimentel)", then walk 10 min. Allow 39–44 min from Entre Campos or Campo Pequeno, and leave one bus early. [S] (2026-12-27)
+- 2 hours before: be at the venue. Check your weight on the test scale, warm up, then check it again. `[U]`
+- 1 hour before: be in the bullpen, the waiting area next to the mats. IBJJF wants you there 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You weigh in once, in your gi, right before your first match. [S] (2026-12-27)
+- After your last match: open class sign-up closes 15 min after you collect your medal. Then [eat](#s5) and [recover](#s6). [S] (2026-12-27)
+
+## Useful information
+- Emergency: call **112** for an ambulance, the police or fire. It is free and works 24 hours a day. [S] (2026-12-27)
+- Health advice line, SNS 24: **808 24 24 24**, 24 hours a day. [S] (2026-12-27)
+- The nearest hospital with a 24-hour emergency department is [Hospital Beatriz Ângelo](https://www.google.com/maps/search/?api=1&query=Hospital%20Beatriz%20%C3%82ngelo&query_place_id=ChIJVRU29jotGQ0R_zeg-xLw8nk) in Loures, 8 min by car from the venue. [S] (2026-12-27)
+- Hospital phone: **+351 21 984 7200**. [S] (2026-12-27)
+- [Farmácia Reis Barata](https://www.google.com/maps/search/?api=1&query=Farm%C3%A1cia%20Reis%20Barata%20Odivelas&query_place_id=ChIJpcwwtfQxGQ0RjtHIzqtTr38) in Odivelas is listed as open 24 hours: **+351 21 937 0246**. [S] (2026-12-27)
+
+## 1. Venue & schedule
+- The event is at capacity. IBJJF is only taking names on its waiting lists. [S] (2026-12-27)
+- Dates to know: [S] (2026-12-27)
+  > Athlete corrections close: 4 Jan
+  > Professor corrections: 5–6 Jan
+  > Check day: 8 Jan, 17:00
+  > Final schedule and brackets: 12 Jan
+- This table shows who fights on which day. IBJJF says to be ready to compete at any time that day. [S] (2026-12-26)
+
+| Day | Fighting that day |
+|---|---|
+| Wed 13 Jan | White: Master, all ages; Blue: Master 1 female; Blue: Masters 2–3; Blue: Masters 4–7 female |
+| Thu 14 Jan | Blue: Masters 1 and 4–7 male; Purple: Master 1 male; Purple: Master 2 |
+| Fri 15 Jan | Purple: Master 1 female; Purple: Masters 3–7; Brown: Masters 1–3 male |
+| Sat 16 Jan | Brown: Masters 1–3 female; Brown: Master 4; Black: Master 1 female; Black: Masters 2–3 |
+| Sun 17 Jan | Brown: Masters 6–7; Black: Master 1 male; Black: Masters 4–7 |
+| Mon 18 Jan | White: Adult male, Rooster to Heavy; Blue: Adult female; Brown: Master 5 |
+| Tue 19 Jan | White: Adult male, Super Heavy and Ultra Heavy; White: Adult female; Blue: Adult male, Rooster to Middle |
+| Wed 20 Jan | Blue: Adult male, Medium Heavy to Ultra Heavy and Open Class; Purple: Adult female; Purple: Adult male, Rooster to Middle |
+| Thu 21 Jan | White: Juvenile 1–2; Blue: Juvenile 1 male, Rooster to Light and Open Class Light; Blue: Juvenile 1 female; Purple: Adult male, Medium Heavy to Ultra Heavy and Open Class; Brown: Adult |
+| Fri 22 Jan | Blue: Juvenile 2 male, Rooster to Light and Open Class Light; Blue: Juvenile 2 female; Purple: Juvenile 1–2; Black: Adult |
+| Sat 23 Jan | Blue: Juvenile 1–2 male, Middle to Ultra Heavy and Open Class Heavy; Black: Adult, finals |
+
+- The pre-schedule can still change. Check it again on 12 January, before you book anything you can't move. [S] (2026-12-27)
+- Adult male black belts in brackets of 9 or more can weigh in on Friday, 10:00–17:00. The event page doesn't say which Friday, so ask IBJJF before you plan around it. [S] (2026-12-27)
+- Adult black belts need both a royal blue gi and a white gi from the quarter-finals on. [S] (2026-12-27)
+- Spectators get in free. The doors open about 1 hour before the first match. [S] (2026-12-27)
+- Not allowed in the venue: food, signs, flags, pets and professional cameras. [S] (2026-12-27)
+- Visitors say the toilets and changing rooms are clean and there is plenty of parking. They rate the food at the hall as weak and the water as expensive. [S] (2026-12-27)
+- We don't know the shoe rules, the lockers, the warm-up area or the phone signal yet. `[U]`
+
+## 3. Logistics
+### Airport to your hotel
+- Lisbon airport (LIS) is close to the hotels: 9 min by taxi to Entre Campos at midday, or 18–21 min by bus 783 or 744. [S] (2026-12-27)
+- Taxis from the airport into the city have fixed fares, with luggage included. The ride back to the airport runs on the meter. [S] (2026-10)
+  > Entre Campos and Campo Pequeno (zone 1): €16 · US$17 by day, €19 · US$20 at night
+  > Príncipe Real and the centre (zone 2): €19 · US$20 by day, €23 · US$25 at night
+- If your passport is from outside the EU, border control takes your photo and fingerprints on your first entry. The queue is longest from 05:00 to 09:30. [S] (2026-11)
+
+### To the venue
+- Don't plan to walk from the metro in the morning. It is about 26 min on foot from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) or [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), the last two stops on the yellow line. [S] (2026-12-27)
+- By metro and bus: take the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), then bus 736 for 3 stops, then walk 10 min. It takes 39–44 min from Entre Campos or Campo Pequeno. [S] (2026-12-27)
+- By one bus: the 736 also runs from Entre Campos to the same stop, with no change. It takes 47–54 min on weekday mornings and 43–45 min at weekends. [S] (2026-12-27)
+- By metro and taxi: the ride is 6 min by car from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) station to the hall. [S] (2026-12-27)
+- By taxi, Uber or Bolt all the way: the ride is 16–19 min from the hotels at 08:00, and 22 min from the airport. [S] (2026-12-27) Our estimate from Entre Campos is €8–12 · US$9–13. `[U]`
+- Going back: the same bus stop is an 8-min walk from the hall, and the 736 takes 34–44 min to Entre Campos, walk included. By car it is 14 min at midday and 18 min at 18:00. [S] (2026-12-27)
+
+### Metro and bus fares
+- Tap a contactless bank card or phone at the metro gate. You don't need to buy a ticket first. [S] (2026-12-27)
+- Metro fares from 1 January 2027: [S] (2026-12)
+  > Single ride with a bank card: €1.99 · US$2
+  > 24-hour ticket, metro and Carris buses: €7.55 · US$8
+- The metro runs 06:30–01:00. The yellow line comes about every 4 min in the weekday morning peak, and every 9 min at weekends. North of Campo Grande, allow up to 12 min in the middle of the day. [S] (2026-12-27)
+- A new circular line is planned for early 2027 and may change where yellow line trains go. Check the route map in the week you fly. [S] (2026-11)
+
+## 4. Lodging
+Minimum requirements for a hotel, the same as for Nagoya:
+> 3.8 or better on Google, with 300+ reviews
+> <45 min door to door by public transport
+> <20 min by taxi
+
+| Hotel | Taxi to the venue at 08:00\* | Metro and bus, door to door\* |
+|---|---|---|
+| NH Lisboa Campo Grande | 16 min | 42 min |
+| Hotel 3K Europa | 17 min | 43 min |
+| Hotel Alif Campo Pequeno | 18 min | 44 min |
+| Jupiter Lisboa | 18 min | 42 min |
+| Turim Ibéria | 19 min | 43 min |
+| Holiday Inn Continental | 19 min | 44 min |
+| Hotel White Lisboa | 20 min | 41 min |
+| Luster Hotel | 20 min | 44 min |
+
+\* Google Routes with traffic, for Thu 14 Jan at 08:00. [S] (2026-12-27)
+
+- Hotels charge more in event week than the "from" prices you see online. The prices below are quotes we saw for event dates, on the day shown. [S] (2026-12-26)
+- Lisbon charges a city tax of €4 · US$4 per person per night, for up to 7 nights, from age 13. [S] (2026-12-27)
+- Planes pass over the Campo Grande and Campo Pequeno area on the way to the airport. Pack earplugs. [S] (2026-12-27)
+
+### Within a 25-min walk
+- No hotel within a 25-min walk meets our minimum. [S] (2026-12-27)
+### Within 45 min: Entre Campos and Campo Pequeno, on the yellow line
+- [**NH Lisboa Campo Grande**](https://www.google.com/maps/search/?api=1&query=NH%20Lisboa%20Campo%20Grande&query_place_id=ChIJJSoIzAYzGQ0R36Z9DdenWqs) [S] (2026-12-27)
+  > Google 4.4 (1,416 reviews)
+  > Campo Grande 7, 8 min walk to Entre Campos
+  > Quoted €135 · US$144 a night for event week (2026-12-26)
+  > Continente [3 min](https://www.google.com/maps/search/?api=1&query=Continente%20Bom%20Dia%20Campo%20Grande&query_place_id=ChIJffL_3gYzGQ0R9Yn_PRj35kc) · Pingo Doce [6 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Avenida%20Estados%20Unidos%20da%20Am%C3%A9rica&query_place_id=ChIJ4d2DsgAzGQ0RlrljAu_DAsA) · Lidl [9 min](https://www.google.com/maps/search/?api=1&query=Lidl%20Entrecampos&query_place_id=ChIJa3SoqB0zGQ0Rx3wA5HOF5o8)
+  > Self-service laundry [5 min](https://www.google.com/maps/search/?api=1&query=Uosh%20Lavandaria%20Self%20Service&query_place_id=ChIJvapyNKszGQ0RML-kx1iKPOU), open 08:00–22:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Friendly staff, clean rooms and comfortable beds
+  + Good breakfast, and a supermarket next door
+  + Two 1-star reviews are about extra charges and a refused cancellation, so read the booking terms
+- [**Hotel 3K Europa**](https://www.google.com/maps/search/?api=1&query=Hotel%203K%20Europa&query_place_id=ChIJ0QPD2gczGQ0RkKVZpiboIxA) [S] (2026-12-27)
+  > Google 4.3 (1,688 reviews)
+  > Av. da República 93, between Entre Campos and Campo Pequeno
+  > Continente [2 min](https://www.google.com/maps/search/?api=1&query=Continente%20Bom%20Dia%20Lisboa%20%28Av.%20Rep%C3%BAblica%29&query_place_id=ChIJRbpP1cAzGQ0RuZTZXgWXWrQ) · Lidl [4 min](https://www.google.com/maps/search/?api=1&query=Lidl%20Entrecampos&query_place_id=ChIJa3SoqB0zGQ0Rx3wA5HOF5o8) · Pingo Doce [4 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Campo%20Pequeno&query_place_id=ChIJu84tjaczGQ0RNJ2f9pRBBFs)
+  > Self-service laundry [7 min](https://www.google.com/maps/search/?api=1&query=Lavadouro%20Campo%20Pequeno%20Self-Service%20Laundry&query_place_id=ChIJhzblKKYzGQ0R4x7-hqEjrDQ), open 07:00–24:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Large, clean rooms and a good breakfast
+  + Close to the metro, trains and buses, with some road noise
+  + One guest disliked a strong scent throughout the hotel
+- [**Jupiter Lisboa Hotel**](https://www.google.com/maps/search/?api=1&query=Jupiter%20Lisboa%20Hotel&query_place_id=ChIJgT004wkzGQ0Rhinb1FtJieA) [S] (2026-12-27)
+  > Google 4.5 (4,154 reviews)
+  > Av. da República 46, 3 min walk to Campo Pequeno
+  > The pool and spa cost extra. One booking listing shows them closed 11–18 Jan `[U]`
+  > Continente [4 min](https://www.google.com/maps/search/?api=1&query=Continente%20Bom%20Dia%20Lisboa%20%28Av.%20Rep%C3%BAblica%29&query_place_id=ChIJRbpP1cAzGQ0RuZTZXgWXWrQ) · Pingo Doce [5 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Avenida%205%20de%20Outubro&query_place_id=ChIJ16IbdwkzGQ0RIcNk_7KNyyo) · Lidl [8 min](https://www.google.com/maps/search/?api=1&query=Lidl&query_place_id=ChIJsZKyzIUzGQ0RtcCzfJqn-b8)
+  > Self-service laundry [11 min](https://www.google.com/maps/search/?api=1&query=Lavadouro%20Campo%20Pequeno%20Self-Service%20Laundry&query_place_id=ChIJhzblKKYzGQ0R4x7-hqEjrDQ), open 07:00–24:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Spacious, clean rooms
+  + Strong breakfast
+  + A room away from the lift is quieter
+- [**Turim Ibéria Hotel**](https://www.google.com/maps/search/?api=1&query=Turim%20Ib%C3%A9ria%20Hotel&query_place_id=ChIJORsgCAkzGQ0RH2von46yrrE) [S] (2026-12-27)
+  > Google 4.2 (1,715 reviews)
+  > Av. 5 de Outubro 160, 4 min walk to Campo Pequeno
+  > Quoted €207 · US$221 a night for event week (2026-12-26)
+  > Continente [3 min](https://www.google.com/maps/search/?api=1&query=Continente%20Bom%20Dia&query_place_id=ChIJS3u6j9JkJA0R2NGNRiYDagE) · Pingo Doce [4 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Avenida%205%20de%20Outubro&query_place_id=ChIJ16IbdwkzGQ0RIcNk_7KNyyo) · Lidl [7 min](https://www.google.com/maps/search/?api=1&query=Lidl&query_place_id=ChIJsZKyzIUzGQ0RtcCzfJqn-b8)
+  > Self-service laundry [8 min](https://www.google.com/maps/search/?api=1&query=Speed%20Queen%20Berna%20Lavandaria%20-Self-service%20laundry&query_place_id=ChIJORzFy3QzGQ0RwRggs2zNOyE), open 07:00–23:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Comfortable beds
+  + Street noise, and the basement rooms are the ones to avoid
+  + One Oct 2026 guest had an air-conditioning problem
+- [**Holiday Inn Lisbon – Continental**](https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Lisbon%20%E2%80%93%20Continental&query_place_id=ChIJ2b_3uatlEA0RNCyS1bDEDJA) [S] (2026-12-27)
+  > Google 4.1 (3,409 reviews)
+  > R. Laura Alves 9, 5 min walk to Campo Pequeno
+  > Gym in the hotel
+  > Continente [5 min](https://www.google.com/maps/search/?api=1&query=Continente%20Bom%20Dia%20Lisboa%20%28Av.%20Rep%C3%BAblica%29&query_place_id=ChIJRbpP1cAzGQ0RuZTZXgWXWrQ) · Lidl [7 min](https://www.google.com/maps/search/?api=1&query=Lidl%20Entrecampos&query_place_id=ChIJa3SoqB0zGQ0Rx3wA5HOF5o8) · Pingo Doce [7 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Avenida%205%20de%20Outubro&query_place_id=ChIJ16IbdwkzGQ0RIcNk_7KNyyo)
+  > Self-service laundry [6 min](https://www.google.com/maps/search/?api=1&query=Speed%20Queen%20Berna%20Lavandaria%20-Self-service%20laundry&query_place_id=ChIJORzFy3QzGQ0RwRggs2zNOyE), open 07:00–23:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Quiet rooms and friendly staff
+  + The rooms are dated
+  + One Oct 2026 guest reported items missing from the luggage room
+- [**Hotel Alif Campo Pequeno**](https://www.google.com/maps/search/?api=1&query=Hotel%20Alif%20Campo%20Pequeno&query_place_id=ChIJWV2AjKczGQ0RZ51ANY7MZyU) [S] (2026-12-27)
+  > Google 4.0 (1,802 reviews)
+  > Av. João XXI 80, 4 min walk to Campo Pequeno
+  > Pingo Doce [4 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Campo%20Pequeno&query_place_id=ChIJu84tjaczGQ0RNJ2f9pRBBFs) · Continente [5 min](https://www.google.com/maps/search/?api=1&query=Continente%20Bom%20Dia%20Lisboa%20%28Av.%20Rep%C3%BAblica%29&query_place_id=ChIJRbpP1cAzGQ0RuZTZXgWXWrQ) · Lidl [10 min](https://www.google.com/maps/search/?api=1&query=Lidl%20Entrecampos&query_place_id=ChIJa3SoqB0zGQ0Rx3wA5HOF5o8)
+  > Self-service laundry [6 min](https://www.google.com/maps/search/?api=1&query=Lavadouro%20Campo%20Pequeno%20Self-Service%20Laundry&query_place_id=ChIJhzblKKYzGQ0R4x7-hqEjrDQ), open 07:00–24:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Clean and modern
+  + Close to the metro
+  + One guest heard showers and outside noise
+### Just over the limit, with the best reviews: Saldanha
+- [**Hotel White Lisboa**](https://www.google.com/maps/search/?api=1&query=Hotel%20White%20Lisboa&query_place_id=ChIJBx1aCqAzGQ0RxGXJk0QRQgs) [S] (2026-12-27)
+  > Google 4.5 (880 reviews)
+  > Av. da República 9, at Saldanha metro
+  > **Taxi 20 min:** 1 min over our limit
+  > Pingo Doce [4 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Avenida%20Duque%20de%20%C3%81vila&query_place_id=ChIJk-4s0JYzGQ0RjcMXVNrw9MQ) · Lidl [6 min](https://www.google.com/maps/search/?api=1&query=Lidl&query_place_id=ChIJg8rTlUczGQ0RjAuS3w780ZA)
+  > Self-service laundry [6 min](https://www.google.com/maps/search/?api=1&query=Maria%20Lavaderia&query_place_id=ChIJNXU3vqEzGQ0RJCRLddFq5FI), open 06:00–24:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Very clean, with good beds and showers
+  + The metro entrance is at the door
+  + Small extras in the room: fruit, water and biscuits
+- [**Luster Hotel**](https://www.google.com/maps/search/?api=1&query=Luster%20Hotel&query_place_id=ChIJvxqhDRgzGQ0Re-YmG4qU_jE) [S] (2026-12-27)
+  > Google 4.6 (440 reviews)
+  > Av. Casal Ribeiro 48, near Saldanha metro
+  > **Taxi 20 min:** 1 min over our limit
+  > Spa, gym and indoor pool
+  > Lidl [2 min](https://www.google.com/maps/search/?api=1&query=Lidl&query_place_id=ChIJg8rTlUczGQ0RjAuS3w780ZA) · Pingo Doce [6 min](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Avenida%20Duque%20de%20%C3%81vila&query_place_id=ChIJk-4s0JYzGQ0RjcMXVNrw9MQ)
+  > Self-service laundry [4 min](https://www.google.com/maps/search/?api=1&query=Lavandaria%20LavaMais%20Self-Service&query_place_id=ChIJb5RdJ58zGQ0Rf9i_yHXB9y4), open 08:00–22:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Modern, very clean, with an excellent breakfast
+  + Some rooms are small
+  + One Nov 2026 guest found it overpriced
+### After your last match: Príncipe Real and Avenida
+These are in the old centre, for the nights when you no longer need the venue. A taxi to the hall takes 23–30 min. The rates are for a Sunday or Monday night in event week.
+- [**Casa do Jasmim**](https://www.google.com/maps/search/?api=1&query=Casa%20do%20Jasmim&query_place_id=ChIJLYLb9X4zGQ0RVxMwmnWicEw) [S] (2026-12-27)
+  > Google 4.8 (610 reviews)
+  > €55 · US$59 a night (2026-12-26)
+  > R. do Jasmim 19
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + Helpful staff
+  + A large, varied breakfast
+  + One Dec 2026 guest was not sent the door code before arriving
+- [**A Casa das Janelas com Vista**](https://www.google.com/maps/search/?api=1&query=A%20Casa%20das%20Janelas%20com%20Vista&query_place_id=ChIJKQOv6X8zGQ0RIaQyG_E-n9Y) [S] (2026-12-27)
+  > Google 4.8 (326 reviews)
+  > €80 · US$86 a night (2026-12-26)
+  > R. Nova do Loureiro 35
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + An excellent breakfast
+  + Warm, helpful staff
+  + Small rooms with a view
+- [**Hotel Pátio do Tijolo**](https://www.google.com/maps/search/?api=1&query=Hotel%20P%C3%A1tio%20do%20Tijolo&query_place_id=ChIJBZoj-AEzGQ0R65yrMzucAA4) [S] (2026-12-27)
+  > Google 4.9 (390 reviews)
+  > €87 · US$93 a night (2026-12-26)
+  > Calçada do Tijolo 41A
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + Spacious rooms, good beds and strong showers
+  + A rooftop with a view of the sunset
+  + The streets around it are steep
+- [**BessaHotel Liberdade**](https://www.google.com/maps/search/?api=1&query=BessaHotel%20Liberdade&query_place_id=ChIJc0CAmIEzGQ0RTlSAEE5TYmg) [S] (2026-12-27)
+  > Google 4.6 (1,417 reviews)
+  > €103 · US$110 a night (2026-12-26)
+  > Av. da Liberdade 29
+  > Indoor pool
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + Comfortable, clean rooms
+  + Excellent breakfast and friendly staff
+  + Well placed on the main avenue
+
+## 5. Food
+Minimum requirements for a restaurant:
+> 4.3 or better on Google, with 250+ reviews
+> Near the hotels, the venue or the old centre
+
+- Bread, olives and cheese put on your table are not free. This is the couvert, and you pay only if you asked for it or ate it. [S] (2026-06)
+- Many kitchens close between lunch and dinner, from about 15:00 to 19:00. If you finish fighting at 16:00, look for the places marked "no break". [S] (2026-12-27)
+
+### Cut day and fight morning: supermarkets
+- Each hotel in [Lodging](#s4) lists its nearest supermarkets. For rice cakes, bananas, yoghurt and water, use: [S] (2026-12-27)
+  > [Lidl Entrecampos](https://www.google.com/maps/search/?api=1&query=Lidl%20Entrecampos&query_place_id=ChIJa3SoqB0zGQ0Rx3wA5HOF5o8): 07:30–21:30, Sunday 08:00–21:00
+  > [Pingo Doce Campo Pequeno](https://www.google.com/maps/search/?api=1&query=Pingo%20Doce%20Campo%20Pequeno&query_place_id=ChIJu84tjaczGQ0RNJ2f9pRBBFs): 08:30–21:30
+- Near the venue: Continente Modelo Arroja (08:00–22:00) and Pingo Doce Odivelas (08:00–23:00). [S] (2026-12-27)
+### Between fight days: near the hotels
+- [**Sabores do Campo**](https://www.google.com/maps/search/?api=1&query=Sabores%20do%20Campo&query_place_id=ChIJAX6qjaczGQ0Rkdc9HbdSK0Q) [S] (2026-12-27)
+  > Google 4.8 (5,283 reviews)
+  > In the Campo Pequeno shopping centre, 1 min walk from the metro
+  > Open 11:30–23:00 daily, no break
+  > €10–15 · US$11–16 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Brazilian grill with rice and beans
+  + Very large portions for the price
+  + Three of the ten had bad experiences, two of them with slow service
+- [**House Noodles**](https://www.google.com/maps/search/?api=1&query=House%20Noodles&query_place_id=ChIJn_A-w6UzGQ0R4aabgW9fdrg) [S] (2026-12-27)
+  > Google 4.6 (290 reviews)
+  > Entre Campos, 4 min walk
+  > Open 12:00–15:00 and 19:00–23:00 daily
+  > €10–15 · US$11–16 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Ramen in big portions, with vegan and gluten-free bowls
+  + Fast, friendly service
+  + Good prices
+- [**Adega dos Unidos do Bairro de Santos**](https://www.google.com/maps/search/?api=1&query=Adega%20dos%20Unidos%20do%20Bairro%20de%20Santos&query_place_id=ChIJD76qVgUzGQ0RbAFho82a2YA) [S] (2026-12-27)
+  > Google 4.8 (482 reviews)
+  > 16 min walk from Entre Campos
+  > Open 10:00–14:30 and 17:00–21:30, closed Mondays
+  > €10–15 · US$11–16 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Charcoal chicken is the dish to order
+  + Friendly, simple and local
+  + One guest found it expensive: €23.50 · US$25 for a chicken, rice and chips menu
+- [**Ristorante Mattarello**](https://www.google.com/maps/search/?api=1&query=Ristorante%20Mattarello&query_place_id=ChIJ9yQ__oczGQ0RFV4BGzoMBXo) [S] (2026-12-27)
+  > Google 4.6 (723 reviews)
+  > Campo Pequeno, 9 min walk
+  > Open 12:00–23:30 daily, no break
+  > €15–30 · US$16–32 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Fresh pasta, a simple carb meal between fight days
+  + Quick, friendly service
+  + The tiramisu gets the most praise
+- [**Baía do Peixe**](https://www.google.com/maps/search/?api=1&query=Ba%C3%ADa%20do%20Peixe&query_place_id=ChIJkdNJkqczGQ0R38HhKe_7ksk) [S] (2026-12-27)
+  > Google 4.4 (3,234 reviews)
+  > Campo Pequeno, 4 min walk
+  > Open 12:00–15:30 and 19:00–23:00 daily
+  > €25–50 · US$27–53 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Fresh fish and an all-you-can-eat seafood option
+  + Friendly staff
+  + Two of the ten found the food only average for the price
+### Near the venue
+- [**Fogão Gaúcho Odivelas**](https://www.google.com/maps/search/?api=1&query=Fog%C3%A3o%20Ga%C3%BAcho%20Odivelas&query_place_id=ChIJy2DSqKwzGQ0Rzwpc1PCjGEo) [S] (2026-12-27)
+  > Google 4.6 (956 reviews)
+  > 4 min walk from the venue
+  > Open 12:00–15:00 (Sat–Sun to 16:00) and 19:30–23:00
+  > €20–40 · US$21–43 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Well-seasoned meat, with plenty of sides and vegetables
+  + Attentive staff
+  + Some cuts came over- or undercooked for one guest
+- [**O Prego do Guedes**](https://www.google.com/maps/search/?api=1&query=O%20Prego%20do%20Guedes&query_place_id=ChIJ-1hRMADNHg0RiaEGeEqHX7I) [S] (2026-12-27)
+  > Google 4.6 (317 reviews)
+  > 8 min walk from the venue
+  > Tue–Sat 12:00–24:00, Sun 12:00–16:00, closed Mondays
+  > €20–30 · US$21–32 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Good steak, and fish too
+  + Friendly service
+  + One guest was charged for starters they did not order, so check the bill
+### After your last match
+- [**Restaurante Bonjardim**](https://www.google.com/maps/search/?api=1&query=Restaurante%20Bonjardim&query_place_id=ChIJB0wsKIEzGQ0RHsU0tgF4b-w) [S] (2026-12-27)
+  > Google 4.3 (10,198 reviews)
+  > Travessa de Santo Antão 11, near Restauradores
+  > Open 12:00–23:30 daily, no break
+  > €15–20 · US$16–21 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Juicy roast chicken, the dish to order
+  + Fast, friendly service
+  + Expect a queue; one reviewer says it moves fast
+- [**Laurentina**](https://www.google.com/maps/search/?api=1&query=Laurentina&query_place_id=ChIJcdrFCgwzGQ0RynXK42fDhx8) [S] (2026-12-27)
+  > Google 4.5 (5,792 reviews)
+  > 13 min walk from Campo Pequeno
+  > Mon–Sat 12:00–16:00 and 19:00–23:00, closed Sundays
+  > €25–50 · US$27–53 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Salt cod is the speciality, with other dishes on request
+  + Good service, apart from one complaint about the front desk
+  + It fills up even on weeknights, so reserve
+- [**Galeto**](https://www.google.com/maps/search/?api=1&query=Galeto&query_place_id=ChIJ_UMbe6AzGQ0RmXqpXqj_DAQ) [S] (2026-12-27)
+  > Google 4.3 (7,429 reviews)
+  > Saldanha, 10 min walk from Campo Pequeno
+  > Open 07:30–03:00 daily, no break
+  > €15–30 · US$16–32 a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + A big wrap-around counter, popular with locals
+  + Serves food after midnight
+  + No reservations, so expect a queue
+- [**Café de São Bento**](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20S%C3%A3o%20Bento&query_place_id=ChIJZ17dkH0zGQ0Rk21Hmay_wD8) [S] (2026-12-27)
+  > Google 4.6 (1,866 reviews)
+  > Open 12:00–15:00 and 18:30–01:00 daily
+  > €50 · US$53 or more a person
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Steak in a rich sauce is the dish to order
+  + You ring the doorbell to get in
+  + Excellent service
+- [**Manteigaria**](https://www.google.com/maps/search/?api=1&query=Manteigaria&query_place_id=ChIJcxYntH80GQ0RX2Him1Z7r-g) [S] (2026-12-27)
+  > Google 4.8 (11,161 reviews)
+  > Rua do Loreto 2, Chiado
+  > Open 08:00–24:00 daily
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Custard tarts (pastéis de nata) with a crisp shell and light cream
+  + Several reviewers call them the best in Lisbon
+  + There is often a queue
+
+## 6. Recovery
+Some places that Google lists as "sauna" in Lisbon are adult venues. The ones below are not.
+
+- [**The Hot Cold Club**](https://www.google.com/maps/search/?api=1&query=The%20Hot%20Cold%20Club&query_place_id=ChIJ3S5tUgAzGQ0Rm4kpFgHpusY) [S] (2026-12-27)
+  > Google 4.9 (1,083 reviews)
+  > Príncipe Real, R. da Palmeira 33
+  > Open 08:30–17:30 daily
+  > Sauna at 88 °C, ice baths at 4–14 °C
+  > Our planning notes say €25–30 · US$27–32 a session `[U]`
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + A clean sauna and ice baths at a good temperature
+  + Staff explain the hot and cold rounds
+  + One Nov 2026 guest found the café service unfriendly
+- [**The Spa by Corinthia**](https://www.google.com/maps/search/?api=1&query=The%20Spa%20by%20Corinthia&query_place_id=ChIJo2ukLM4zGQ0RUM0fymGPqjE) [S] (2026-12-27)
+  > Google 4.8 (77 reviews)
+  > Av. Columbano Bordalo Pinheiro 105A
+  > Open 09:00–21:00 daily
+  > Sauna, hammam and cold-water circuit, 2 hours at most
+  > Swimwear required, over-16s only
+  > Our planning notes say €40 · US$43 for 1 hour, €60 · US$64 for 2 `[U]`
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + A good water circuit
+  + Skilled massage therapists
+  + A calm, well-kept space
+- [**Osteo Lisboa**](https://www.google.com/maps/search/?api=1&query=Osteo%20Lisboa&query_place_id=ChIJNUim5BszGQ0Rsb2tUx48Mpc) [S] (2026-12-27)
+  > Google 5.0 (39 reviews)
+  > Osteopathy and massage
+  > Open 10:00–21:00 daily
+  > Price not confirmed `[U]`
+
+## 7. Training
+- Ask before you go. Several academies open their mats to competitors in Europeans week, but we have not confirmed this year's times. `[U]`
+- [**Five Elements Jiu-Jitsu, Rato**](https://www.google.com/maps/search/?api=1&query=Five%20Elements%20Jiu-Jitsu%2C%20Rato&query_place_id=ChIJfZlwsWUzGQ0RgQ2ygqouaww) [S] (2026-12-27)
+  > Google 5.0 (404 reviews)
+  > R. do Sol ao Rato 59A, near Rato, the last stop on the yellow line
+  > Mon–Fri 08:00–21:00, Sat 11:00–12:00, Sun 10:00–11:00
+  > Rents gis
+  > +351 915 267 080
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + Strong training partners and technical coaches
+  + Visitors say they were well received
+  + Classes for adults and children
+- [**Gracie Lisboa**](https://www.google.com/maps/search/?api=1&query=Gracie%20Lisboa&query_place_id=ChIJ_1ckI7wzGQ0Rw7uj7J5ZGIk) [S] (2026-12-27)
+  > Google 4.9 (74 reviews)
+  > R. Cel. Bento Roma 49A, Alvalade
+  > Closed at weekends
+  > Drop-in €15 · US$16, with open mats for competitors in Europeans week (rollmap.co)
+  > +351 967 599 340
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + Excellent coaches
+  + A safe, friendly room
+  + Several class times
+- [**Nova União Lisboa**](https://www.google.com/maps/search/?api=1&query=Nova%20Uni%C3%A3o%20Lisboa&query_place_id=ChIJYcaiYJ_MHg0RZJ3priYPUyQ) [S] (2026-12-27)
+  > Google 4.8 (83 reviews)
+  > R. Carlos Reis 65A
+  > Mon–Fri 09:00–21:30, Sat 09:00–12:00
+  > A Jan 2026 visitor says it opened its mats to Europeans competitors
+  > +351 911 083 709
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + Good facilities, kept very clean
+  + Reviewers praise the black belt head coach
+  + Most of these reviews are from 2022 and 2023
+- [**All About Jiu-Jitsu**](https://www.google.com/maps/search/?api=1&query=All%20About%20Jiu-Jitsu&query_place_id=ChIJdVGXW24zGQ0R6ODRWJ9JCAk) [S] (2026-12-27)
+  > Google 4.6 (54 reviews)
+  > R. Tomás da Fonseca 42A
+  > +351 913 329 778
+  Consensus (5 reviews: 4 pt, 1 en Google, 12/2026):
+  + Two large mat areas
+  + Welcoming to beginners and advanced students
+  + Easy to reach, with parking
+- [**BPT Odivelas**](https://www.google.com/maps/search/?api=1&query=BPT%20Odivelas&query_place_id=ChIJx3AmQKAzGQ0R_omTYZgmiCs) [S] (2026-12-27)
+  > Google 5.0 (39 reviews)
+  > R. de Angola 1, Olival Basto
+  > 33 min walk from the venue, the closest gym we found
+  > +351 965 550 579
+  Consensus (5 reviews: 5 pt Google, 12/2026):
+  + Experienced coaches
+  + Good for competitors and hobbyists
+  + Several class times
+
+## 8. Practical
+### Local manners
+- Start with a greeting: "bom dia" before noon, "boa tarde" after it. It is more polite than a plain "olá". [S] (2026-08)
+- Don't start in Spanish. Most people you meet speak English, and Spanish can sound insensitive. [S] (2026-08)
+- A door marked PUXE looks like "push". It means pull. "Empurre" is push. [S] (2026-12-27)
+- Ask for the bill. The waiter won't bring it until you do. [S] (2026-05)
+- Tips are small here. Locals round up or leave some change. [S] (2026-08)
+- In 1998, Lisbon served feijoada, a bean stew, to 15,000 people on the Vasco da Gama bridge. The bridge opened a week later. [S] (2026-12-27)
+### Phrases
+- Five useful phrases: [S] (2026-12-27)
+  > Hello: Olá
+  > Excuse me: Com licença
+  > The bill, please: A conta, por favor
+  > No, thank you (for the bread and olives): Não, obrigado (men) or obrigada (women)
+  > Where is the scale?: Onde está a balança?
+### Shops and money
+- Tap water is safe to drink, and a restaurant will bring it if you ask. [S] (2026-08)
+- Most places take cards, but some small businesses only take cash. [S] (2026-08)
+- Self-service laundry: [Lavadouro Campo Pequeno](https://www.google.com/maps/search/?api=1&query=Lavadouro%20Campo%20Pequeno&query_place_id=ChIJhzblKKYzGQ0R4x7-hqEjrDQ), 07:00–24:00, or [Speed Queen Berna](https://www.google.com/maps/search/?api=1&query=Speed%20Queen%20Berna&query_place_id=ChIJORzFy3QzGQ0RwRggs2zNOyE), 07:00–23:00. [S] (2026-12-27)
+- Sports shop for tape, slides and a mouthguard: [Decathlon Lisboa](https://www.google.com/maps/search/?api=1&query=Decathlon%20Lisboa&query_place_id=ChIJuzAZaHMzGQ0RB5VCV0oRtXQ), 09:30–22:00. [S] (2026-12-27)
+- Pickpockets work on public transport and in busy tourist areas. Keep your passport and phone in a zipped inside pocket. [S] (2026-08)
+
+## 10. Costs
+An example for one competitor, 4 nights in one room at NH Lisboa Campo Grande, without flights. These are quotes and our estimates, not money we spent. `[U]`
+
+| Item | Details | US$ |
+|---|---|---|
+| Registration | IBJJF, by date of entry (charged in USD) | 140–186 |
+| Hotel | 135 euros a night, 4 nights | 578 |
+| City tax | 4 euros a night | 17 |
+| Airport taxi | 16 euros, one way | 17 |
+| Metro | 1.99 euros a ride, 10 rides | 21 |
+| Food | 30 euros a day, 4 days (our estimate) | 128 |
+| **Total** | | **901–947** |
+
+USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
+
+## 12. Climate
+- January in Lisbon is mild and wet. Averages for 1991–2020 at the airport station: [S] (2026-12-27)
+  > High 14 °C, low 8 °C
+  > Rain on about 10 days of the month
+- Many older buildings have weak heating, so a room can feel colder than the street. `[U]`
+- Sunrise is at about 07:55, so an early trip to the hall is in the dark. [S] (2026-12-27)
+- We will add the forecast from about 4 January, when it reaches the event dates. [S] (2026-12-27)
+- Pack a warm layer for the walk and the warm-up, a rain jacket, and shoes with grip. Lisbon's cobbles are slippery when wet. [S] (2026-08)
+
+## 13. Sources & verification log
+| Date | Field | Tag | Source / verifier |
+|------|-------|-----|-------------------|
+| 2026-12-27 | Event dates, rules on the day, fees, capacity | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
+| 2026-12-26 | Day split | S | IBJJF pre-schedule, linked from the event page |
+| 2026-11-10 | Weigh-in and gi rules | S | IBJJF Rules v6.1 (Jun 2024) |
+| 2026-12-27 | Coords, place IDs, ratings, hours, phones | S | Google Places API (New) |
+| 2026-12-27 | Travel times, for 14 Jan 2027 | S | Google Routes API, transit and traffic-aware driving |
+| 2026-12-27 | Reviews: 10 per hotel and restaurant (Portuguese and English), 5 per spa, gym and old-centre hotel | S | Google Places API (New) |
+| 2026-12-26 | Hotel quotes for event dates | S | Booking sites, read on the day shown |
+| 2026-12-27 | Metro hours, frequency, bank cards | S | [Metropolitano de Lisboa](https://www.metrolisboa.pt/en/metro-bank-card/) |
+| 2026-12 | Metro fares for 2027 | S | lisboasecreta.co |
+| 2026-10 | Airport taxi fares | S | [DECO PROteste](https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/taxis-com-tarifa-fixa-aeroporto-lisboa) |
+| 2026-06 | Couvert rule | S | DECO PROteste |
+| 2026-12-27 | Emergency number, SNS 24 | S | gov.pt |
+| 2026-11 | Border checks (EES), queues | S | schengenvisainfo.com |
+| 2026-11 | Circular metro line | S | eco.sapo.pt |
+| 2026-12 | Strikes | S | transitoagora.pt |
+| 2026-12-27 | City tax | S | servicos.lisboa.pt |
+| 2026-12-27 | Manners, water, tipping, cards | S | [Lonely Planet](https://www.lonelyplanet.com/articles/things-to-know-before-traveling-to-portugal); [idealista](https://www.idealista.pt/en/news/node/75246) |
+| 2026-12-27 | Puxe and empurre | S | [Practice Portuguese](https://www.practiceportuguese.com/learning-notes/false-cognates/) |
+| 2026-12-27 | Feijoada on the bridge | S | [Turismo de Lisboa](https://www.visitlisboa.com/es/articulos/a-big-bean-stew-in-vasco-da-gama-bridge) |
+| 2026-12-27 | Climate | S | [IPMA normals 1991–2020](https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_LISBOA_GAGO_COUTINHO.pdf) |
+| 2026-12-24 | FX rate | S | ECB reference rate |
