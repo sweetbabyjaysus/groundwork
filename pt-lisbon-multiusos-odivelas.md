@@ -29,13 +29,13 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
   > Government photo ID or IBJJF membership card
   > Two gis, belt, mouthguard, slides
   > Adult black belts: one royal blue gi and one white gi
-  > Your own food for before and after the weigh-in. Food is not allowed in the venue, so eat outside
+  > Your own food, to eat outside: IBJJF doesn't allow food in the venue
   > Everything must pass the [uniform rules](https://ibjjf.com/uniform)
-- 4 hours before: eat a light, easy meal near your hotel. Mostly carbs, some protein, low fat, fibre and salt. Nothing new. [Food](#s5) lists supermarkets and restaurants. `[U]`
+- 4 hours before: eat a light, easy meal near your hotel. Choose mostly carbs with some protein, and keep fat, fibre and salt low. Don't try anything new. [Food](#s5) lists supermarkets and restaurants. `[U]`
 - 3 hours before: leave your hotel. By taxi, Uber or Bolt it is 16–19 min from the hotels we list, in 08:00 traffic. [S] (2026-12-27)
 - By metro and bus: take the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), then bus 736 for 3 stops to "Odivelas (B. Dr. Lima Pimentel)", then walk 10 min. Allow 39–44 min from Entre Campos or Campo Pequeno, and leave one bus early. [S] (2026-12-27)
 - 2 hours before: be at the venue. Check your weight on the test scale, warm up, then check it again. `[U]`
-- 1 hour before: be in the bullpen, one hour before your division's estimated start. The screens are the only official call. You weigh in once, in your gi, right before your first match. [S] (2026-12-27)
+- 1 hour before: be in the bullpen, the waiting area next to the mats. IBJJF wants you there 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You weigh in once, in your gi, right before your first match. [S] (2026-12-27)
 - After your last match: open class sign-up closes 15 min after you collect your medal. Then [eat](#s5) and [recover](#s6). [S] (2026-12-27)
 
 ## Useful information
@@ -52,7 +52,7 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
   > Professor corrections: 5–6 Jan
   > Check day: 8 Jan, 17:00
   > Final schedule and brackets: 12 Jan
-- Who fights on which day. IBJJF says to be ready to compete at any time that day. [S] (2026-12-26)
+- This table shows who fights on which day. IBJJF says to be ready to compete at any time that day. [S] (2026-12-26)
 
 | Day | Fighting that day |
 |---|---|
@@ -71,32 +71,32 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
 - The pre-schedule can still change. Check it again on 12 January, before you book anything you can't move. [S] (2026-12-27)
 - Adult male black belts in brackets of 9 or more can weigh in on Friday, 10:00–17:00. The event page doesn't say which Friday, so ask IBJJF before you plan around it. [S] (2026-12-27)
 - Adult black belts need both a royal blue gi and a white gi from the quarter-finals on. [S] (2026-12-27)
-- Watching is free. Doors open about 1 hour before the first match. [S] (2026-12-27)
+- Spectators get in free. The doors open about 1 hour before the first match. [S] (2026-12-27)
 - Not allowed in the venue: food, signs, flags, pets and professional cameras. [S] (2026-12-27)
 - Visitors say the toilets and changing rooms are clean and there is plenty of parking. They rate the food at the hall as weak and the water as expensive. [S] (2026-12-27)
-- Shoe rules, lockers, warm-up area and phone signal: we don't know yet. `[U]`
+- We don't know the shoe rules, the lockers, the warm-up area or the phone signal yet. `[U]`
 
 ## 3. Logistics
 ### Airport to your hotel
 - Lisbon airport (LIS) is close to the hotels: 9 min by taxi to Entre Campos at midday, or 18–21 min by bus 783 or 744. [S] (2026-12-27)
-- Fixed taxi fares from the airport, luggage included. They only apply from the airport into the city. [S] (2026-10)
+- Taxis from the airport into the city have fixed fares, with luggage included. The ride back to the airport runs on the meter. [S] (2026-10)
   > Entre Campos and Campo Pequeno (zone 1): €16 · US$17 by day, €19 · US$20 at night
   > Príncipe Real and the centre (zone 2): €19 · US$20 by day, €23 · US$25 at night
 - If your passport is from outside the EU, border control takes your photo and fingerprints on your first entry. The queue is longest from 05:00 to 09:30. [S] (2026-11)
 
 ### To the venue
 - Don't plan to walk from the metro in the morning. It is about 26 min on foot from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) or [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), the last two stops on the yellow line. [S] (2026-12-27)
-- Metro and bus: yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), bus 736 for 3 stops, then a 10-min walk. 39–44 min from Entre Campos or Campo Pequeno. [S] (2026-12-27)
-- One bus, no change: 736 also runs from Entre Campos to the same stop. It is slower on weekday mornings: 47–54 min, or 43–45 min at weekends. [S] (2026-12-27)
-- Metro then taxi: it is 6 min by car from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) station to the hall. [S] (2026-12-27)
-- Taxi, Uber or Bolt all the way: 16–19 min from the hotels at 08:00, and 22 min from the airport. [S] (2026-12-27) Our fare estimate from Entre Campos: €8–12 · US$9–13. `[U]`
-- Going back: 736 from the same stop, an 8-min walk from the hall. 34–44 min to Entre Campos. By car it is 14–18 min. [S] (2026-12-27)
+- By metro and bus: take the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), then bus 736 for 3 stops, then walk 10 min. It takes 39–44 min from Entre Campos or Campo Pequeno. [S] (2026-12-27)
+- By one bus: the 736 also runs from Entre Campos to the same stop, with no change. It takes 47–54 min on weekday mornings and 43–45 min at weekends. [S] (2026-12-27)
+- By metro and taxi: the ride is 6 min by car from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) station to the hall. [S] (2026-12-27)
+- By taxi, Uber or Bolt all the way: the ride is 16–19 min from the hotels at 08:00, and 22 min from the airport. [S] (2026-12-27) Our estimate from Entre Campos is €8–12 · US$9–13. `[U]`
+- Going back: the same bus stop is an 8-min walk from the hall, and the 736 takes 34–44 min to Entre Campos, walk included. By car it is 14 min at midday and 18 min at 18:00. [S] (2026-12-27)
 
 ### Metro and bus fares
 - Tap a contactless bank card or phone at the metro gate. You don't need to buy a ticket first. [S] (2026-12-27)
 - Metro fares from 1 January 2027: [S] (2026-12)
-  > Single ride with a bank card: €1.99 · US$2.13
-  > 24-hour ticket, metro and Carris buses: €7.55 · US$8.07
+  > Single ride with a bank card: €1.99 · US$2
+  > 24-hour ticket, metro and Carris buses: €7.55 · US$8
 - The metro runs 06:30–01:00. The yellow line comes about every 4 min in the weekday morning peak, and every 9 min at weekends. North of Campo Grande, allow up to 12 min in the middle of the day. [S] (2026-12-27)
 - A new circular line is planned for early 2027 and may change where yellow line trains go. Check the route map in the week you fly. [S] (2026-11)
 
@@ -119,12 +119,12 @@ Minimum requirements for a hotel, the same as for Nagoya:
 
 \* Google Routes with traffic, for Thu 14 Jan at 08:00. [S] (2026-12-27)
 
-- Event-week rates are far higher than the "from" prices you see online. The prices below are quotes we saw for event dates, on the day shown. [S] (2026-12-26)
-- Lisbon charges a city tax of €4 · US$4.28 per person per night, for up to 7 nights, from age 13. [S] (2026-12-27)
+- Hotels charge more in event week than the "from" prices you see online. The prices below are quotes we saw for event dates, on the day shown. [S] (2026-12-26)
+- Lisbon charges a city tax of €4 · US$4 per person per night, for up to 7 nights, from age 13. [S] (2026-12-27)
 - Planes pass over the Campo Grande and Campo Pequeno area on the way to the airport. Pack earplugs. [S] (2026-12-27)
 
 ### Within a 25-min walk
-- No hotel meets our minimum. [S] (2026-12-27)
+- No hotel within a 25-min walk meets our minimum. [S] (2026-12-27)
 ### Within 45 min: Entre Campos and Campo Pequeno, on the yellow line
 - [**NH Lisboa Campo Grande**](https://www.google.com/maps/search/?api=1&query=NH%20Lisboa%20Campo%20Grande&query_place_id=ChIJJSoIzAYzGQ0R36Z9DdenWqs) [S] (2026-12-27)
   > Google 4.4 (1,416 reviews)
@@ -182,7 +182,7 @@ Minimum requirements for a hotel, the same as for Nagoya:
   > Self-service laundry [6 min](https://www.google.com/maps/search/?api=1&query=Lavadouro%20Campo%20Pequeno%20Self-Service%20Laundry&query_place_id=ChIJhzblKKYzGQ0R4x7-hqEjrDQ), open 07:00–24:00
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
   + Clean and modern
-  + The metro is very close
+  + Close to the metro
   + One guest heard showers and outside noise
 ### Just over the limit, with the best reviews: Saldanha
 - [**Hotel White Lisboa**](https://www.google.com/maps/search/?api=1&query=Hotel%20White%20Lisboa&query_place_id=ChIJBx1aCqAzGQ0RxGXJk0QRQgs) [S] (2026-12-27)
@@ -204,7 +204,7 @@ Minimum requirements for a hotel, the same as for Nagoya:
   > Self-service laundry [4 min](https://www.google.com/maps/search/?api=1&query=Lavandaria%20LavaMais%20Self-Service&query_place_id=ChIJb5RdJ58zGQ0Rf9i_yHXB9y4), open 08:00–22:00
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
   + Modern, very clean, with an excellent breakfast
-  + Rooms are fairly small
+  + Some rooms are small
   + One Nov 2026 guest found it overpriced
 ### After your last match: Príncipe Real and Avenida
 These are in the old centre, for the nights when you no longer need the venue. A taxi to the hall takes 23–30 min. The rates are for a Sunday or Monday night in event week.
@@ -329,7 +329,7 @@ Minimum requirements for a restaurant:
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
   + Juicy roast chicken, the dish to order
   + Fast, friendly service
-  + Expect a queue, which moves quickly
+  + Expect a queue; one reviewer says it moves fast
 - [**Laurentina**](https://www.google.com/maps/search/?api=1&query=Laurentina&query_place_id=ChIJcdrFCgwzGQ0RynXK42fDhx8) [S] (2026-12-27)
   > Google 4.5 (5,792 reviews)
   > 13 min walk from Campo Pequeno
@@ -346,7 +346,7 @@ Minimum requirements for a restaurant:
   > €15–30 · US$16–32 a person
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
   + A big wrap-around counter, popular with locals
-  + The kitchen is open very late
+  + Serves food after midnight
   + No reservations, so expect a queue
 - [**Café de São Bento**](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20S%C3%A3o%20Bento&query_place_id=ChIJZ17dkH0zGQ0Rk21Hmay_wD8) [S] (2026-12-27)
   > Google 4.6 (1,866 reviews)
@@ -376,7 +376,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Our planning notes say €25–30 · US$27–32 a session `[U]`
   Consensus (5 reviews: 5 pt Google, 12/2026):
   + A clean sauna and ice baths at a good temperature
-  + Staff explain the hot and cold rounds clearly
+  + Staff explain the hot and cold rounds
   + One Nov 2026 guest found the café service unfriendly
 - [**The Spa by Corinthia**](https://www.google.com/maps/search/?api=1&query=The%20Spa%20by%20Corinthia&query_place_id=ChIJo2ukLM4zGQ0RUM0fymGPqjE) [S] (2026-12-27)
   > Google 4.8 (77 reviews)
@@ -425,7 +425,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > +351 911 083 709
   Consensus (5 reviews: 5 pt Google, 12/2026):
   + Good facilities, kept very clean
-  + A black belt coach the reviewers rate highly
+  + Reviewers praise the black belt head coach
   + Most of these reviews are from 2022 and 2023
 - [**All About Jiu-Jitsu**](https://www.google.com/maps/search/?api=1&query=All%20About%20Jiu-Jitsu&query_place_id=ChIJdVGXW24zGQ0R6ODRWJ9JCAk) [S] (2026-12-27)
   > Google 4.6 (54 reviews)
@@ -448,11 +448,11 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 ## 8. Practical
 ### Local manners
 - Start with a greeting: "bom dia" before noon, "boa tarde" after it. It is more polite than a plain "olá". [S] (2026-08)
-- Don't open in Spanish. Many people here speak English, and Spanish can come across as careless. [S] (2026-08)
+- Don't start in Spanish. Most people you meet speak English, and Spanish can sound insensitive. [S] (2026-08)
 - A door marked PUXE looks like "push". It means pull. "Empurre" is push. [S] (2026-12-27)
-- Ask for the bill. Waiters leave you in peace until you do. [S] (2026-05)
-- Tipping is small: round up, or leave some change. [S] (2026-08)
-- Lisbon takes feijoada, its bean stew, seriously. In 1998, the city served it to 15,000 people on the Vasco da Gama bridge, a week before the bridge opened. [S] (2026-12-27)
+- Ask for the bill. The waiter won't bring it until you do. [S] (2026-05)
+- Tips are small here. Locals round up or leave some change. [S] (2026-08)
+- In 1998, Lisbon served feijoada, a bean stew, to 15,000 people on the Vasco da Gama bridge. The bridge opened a week later. [S] (2026-12-27)
 ### Phrases
 - Five useful phrases: [S] (2026-12-27)
   > Hello: Olá
@@ -462,7 +462,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Where is the scale?: Onde está a balança?
 ### Shops and money
 - Tap water is safe to drink, and a restaurant will bring it if you ask. [S] (2026-08)
-- Cards work almost everywhere, but some small businesses only take cash. [S] (2026-08)
+- Most places take cards, but some small businesses only take cash. [S] (2026-08)
 - Self-service laundry: [Lavadouro Campo Pequeno](https://www.google.com/maps/search/?api=1&query=Lavadouro%20Campo%20Pequeno&query_place_id=ChIJhzblKKYzGQ0R4x7-hqEjrDQ), 07:00–24:00, or [Speed Queen Berna](https://www.google.com/maps/search/?api=1&query=Speed%20Queen%20Berna&query_place_id=ChIJORzFy3QzGQ0RwRggs2zNOyE), 07:00–23:00. [S] (2026-12-27)
 - Sports shop for tape, slides and a mouthguard: [Decathlon Lisboa](https://www.google.com/maps/search/?api=1&query=Decathlon%20Lisboa&query_place_id=ChIJuzAZaHMzGQ0RB5VCV0oRtXQ), 09:30–22:00. [S] (2026-12-27)
 - Pickpockets work on public transport and in busy tourist areas. Keep your passport and phone in a zipped inside pocket. [S] (2026-08)
@@ -487,7 +487,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
   > High 14 °C, low 8 °C
   > Rain on about 10 days of the month
 - Many older buildings have weak heating, so a room can feel colder than the street. `[U]`
-- Sunrise is just before 08:00, so an early trip to the hall is in the dark. [S] (2026-12-27)
+- Sunrise is at about 07:55, so an early trip to the hall is in the dark. [S] (2026-12-27)
 - We will add the forecast from about 4 January, when it reaches the event dates. [S] (2026-12-27)
 - Pack a warm layer for the walk and the warm-up, a rain jacket, and shoes with grip. Lisbon's cobbles are slippery when wet. [S] (2026-08)
 
