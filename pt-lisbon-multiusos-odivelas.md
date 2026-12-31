@@ -237,17 +237,17 @@ These are for the nights when you no longer need the venue. A taxi to the hall t
   > No metro nearby. By tram 25 to Chiado: 20 min
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
   + Large, quiet rooms with comfortable beds
-  + Kind staff at any hour
+  + Kind, helpful staff
   + A library with drinks and a view of the river
 - [**Dear Lisbon Palace Chiado**](https://www.google.com/maps/search/?api=1&query=Dear%20Lisbon%20Palace%20Chiado&query_place_id=ChIJ75IlzX40GQ0RuPqYxL2J4Lg) [S] (2026-12-31)
   > Google 4.7 (228 reviews)
   > R. Ivens 35, 1 min walk from Baixa-Chiado metro
-  > Best for a small guesthouse stay
+  > Best if you prefer a small guesthouse
   > Reception 08:00–17:00
   > No lift, according to guests
   > Below our minimum of 300 reviews
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
-  + Staff who help with everything
+  + Friendly, helpful staff
   + An excellent breakfast
   + Large rooms in an old building
 - [**Hotel das Amoreiras**](https://www.google.com/maps/search/?api=1&query=Hotel%20das%20Amoreiras&query_place_id=ChIJ_zbkTrczGQ0R5UHvTIX0gTo) [S] (2026-12-31)
@@ -257,7 +257,7 @@ These are for the nights when you no longer need the venue. A taxi to the hall t
   > No spa or gym
   > Below our minimum of 300 reviews
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
-  + Service is the first thing reviewers mention
+  + Excellent service
   + A quiet square with a garden
   + Beautiful rooms, but small ones with little storage
 - [**Dalma Old Town Suites**](https://www.google.com/maps/search/?api=1&query=Dalma%20Old%20Town%20Suites&query_place_id=ChIJg8cRJHY0GQ0Ra8y0kUmPc74) [S] (2026-12-31)
@@ -349,6 +349,7 @@ Minimum requirements for a restaurant:
   + Friendly service
   + One guest was charged for starters they did not order, so check the bill
 ### After your last match
+We hope you need a table for the whole team.
 - [**Restaurante Bonjardim**](https://www.google.com/maps/search/?api=1&query=Restaurante%20Bonjardim&query_place_id=ChIJB0wsKIEzGQ0RHsU0tgF4b-w) [S] (2026-12-27)
   > Google 4.3 (10,198 reviews)
   > Travessa de Santo Antão 11, near Restauradores
