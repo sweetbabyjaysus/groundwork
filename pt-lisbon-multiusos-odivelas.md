@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 12, S: 86, U: 11}
+verification_summary: {V: 15, S: 83, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -81,11 +81,11 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
 ## 3. Logistics
 ### Airport to your hotel
 - Lisbon airport (LIS) is close to the hotels: 9 min by taxi to Entre Campos at midday, or 18–21 min by bus 783 or 744. [S] (2026-12-27)
-- Taxis from the airport into the city have fixed fares, with luggage included. The ride back to the airport runs on the meter. [S] (2026-10)
+- Taxis from the airport into the city have fixed fares, with luggage included. The ride back to the airport runs on the meter. [V] (2026-12-31)
   > Entre Campos and Campo Pequeno (zone 1): €16 · US$17 by day, €19 · US$20 at night
   > Príncipe Real and the centre (zone 2): €19 · US$20 by day, €23 · US$25 at night
-- If your passport is from outside the EU, border control takes your photo and fingerprints on your first entry. The queue is longest from 05:00 to 09:30. [S] (2026-11)
-- By car from the airport straight to the hall: 22 min. [S] (2026-12-27)
+- If your passport is from outside the EU, border control takes your photo and fingerprints on your first entry. The queue is longest from 05:00 to 09:30. [V] (2026-12-31)
+- By car from the airport straight to the hall: 22 min. [V] (2026-12-31)
 
 ### At the hall
 Routes to the hall from the hotels and the metro are in the [fight-day plan](#plan).
