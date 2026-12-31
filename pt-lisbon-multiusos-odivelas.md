@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 6, S: 93, U: 11}
+verification_summary: {V: 7, S: 92, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -46,7 +46,7 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
 - Health advice line, SNS 24: **808 24 24 24**, 24 hours a day. [S] (2026-12-27)
 - The nearest hospital with a 24-hour emergency department is [Hospital Beatriz Ângelo](https://www.google.com/maps/search/?api=1&query=Hospital%20Beatriz%20%C3%82ngelo&query_place_id=ChIJVRU29jotGQ0R_zeg-xLw8nk) in Loures, 8 min by car from the venue. [V] (2026-12-31)
 - Hospital phone: **+351 21 984 7200**. [V] (2026-12-31)
-- [Farmácia Reis Barata](https://www.google.com/maps/search/?api=1&query=Farm%C3%A1cia%20Reis%20Barata%20Odivelas&query_place_id=ChIJpcwwtfQxGQ0RjtHIzqtTr38) in Odivelas is listed as open 24 hours: **+351 21 937 0246**. [S] (2026-12-27)
+- [Farmácia Reis Barata](https://www.google.com/maps/search/?api=1&query=Farm%C3%A1cia%20Reis%20Barata%20Odivelas&query_place_id=ChIJpcwwtfQxGQ0RjtHIzqtTr38) in Odivelas is open 24 hours: **+351 21 937 0246**. [V] (2026-12-31)
 
 ## 1. Venue & schedule
 - The event is at capacity. IBJJF is only taking names on its waiting lists. [S] (2026-12-27)
