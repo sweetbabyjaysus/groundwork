@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 10, S: 89, U: 11}
+verification_summary: {V: 11, S: 87, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -75,8 +75,7 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
 - Adult male black belts in brackets of 9 or more can weigh in on Friday, 10:00–17:00. The event page doesn't say which Friday, so ask IBJJF before you plan around it. [S] (2026-12-27)
 - Adult black belts need both a royal blue gi and a white gi from the quarter-finals on. [S] (2026-12-27)
 - Spectators get in free. The doors open about 1 hour before the first match. [S] (2026-12-27)
-- Not allowed in the venue: food, signs, flags, pets and professional cameras. [S] (2026-12-27)
-- Visitors say the toilets and changing rooms are clean and there is plenty of parking. They rate the food at the hall as weak and the water as expensive. [S] (2026-12-27)
+- Visitors say the toilets and changing rooms are clean and there is plenty of parking. They rate the food at the hall as weak and the water as expensive. [V] (2026-12-31)
 - We don't know the shoe rules, the lockers, the warm-up area or the phone signal yet. `[U]`
 
 ## 3. Logistics
