@@ -12,8 +12,8 @@ events: [ibjjf-european-2027]
 nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
-last_updated: 2026-12-27
-verification_summary: {V: 0, S: 98, U: 13}
+last_updated: 2026-12-31
+verification_summary: {V: 1, S: 98, U: 13}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -25,8 +25,8 @@ We wrote this guide from research and have not checked it on site yet. Each line
 
 ## Fight-day plan
 M is the time of your first match. IBJJF publishes the final schedule and brackets on 12 January. Until then, the [pre-schedule](#s1) gives your day, not your time. The times below count back from M.
-- The night before: check your time on [Mat Call](https://matcall.app/) or the [IBJJF bracket site](https://www.bjjcompsystem.com/). Weigh yourself in your gi and belt. Then pack: [S] (2026-12-27)
-  > Government photo ID or IBJJF membership card
+- The night before: check your time on [Mat Call](https://matcall.app/) or the [IBJJF bracket site](https://www.bjjcompsystem.com/). Weigh yourself in your gi and belt. Then pack: [S] (2026-12-27) [V] (2026-12-31)
+  > Government photo ID, a valid IBJJF membership card, or the QR code in the IBJJF app
   > Two gis, belt, mouthguard, slides
   > Adult black belts: one royal blue gi and one white gi
   > Your own food, to eat outside: IBJJF doesn't allow food in the venue
@@ -494,6 +494,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2026-12-31 | QR code in the IBJJF app accepted as ID | V | 2026-12-31. The [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) names photo ID and the membership card, not the QR code |
 | 2026-12-27 | Event dates, rules on the day, fees, capacity | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
 | 2026-12-26 | Day split | S | IBJJF pre-schedule, linked from the event page |
 | 2026-11-10 | Weigh-in and gi rules | S | IBJJF Rules v6.1 (Jun 2024) |
