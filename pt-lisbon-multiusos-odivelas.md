@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 15, S: 83, U: 11}
+verification_summary: {V: 15, S: 82, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -467,13 +467,17 @@ An example for one competitor, 4 nights in one room at NH Lisboa Campo Grande, w
 USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
 
 ## 12. Climate
-- January in Lisbon is mild and wet. Averages for 1991–2020 at the airport station: [S] (2026-12-27)
-  > High 14 °C, low 8 °C
-  > Rain on about 10 days of the month
+| When | High / low | Rain | Sunrise |
+|---|---|---|---|
+| Average January day in Lisbon | 14 / 8 °C | 10 of 31 days | 07:55 |
+
+- Temperatures and rain are averages for 1991–2020 at the airport station. The sunrise time is for the event dates. [S] (2026-12-27)
 - Many older buildings have weak heating, so a room can feel colder than the street. `[U]`
-- Sunrise is at about 07:55, so an early trip to the hall is in the dark. [S] (2026-12-27)
 - We will add the forecast from about 4 January, when it reaches the event dates. [S] (2026-12-27)
-- Pack a warm layer for the walk and the warm-up, a rain jacket, and shoes with grip. Lisbon's cobbles are slippery when wet. [S] (2026-08)
+- What to pack: [S] (2026-08)
+  > Warm layer for the walk and the warm-up
+  > Rain jacket
+  > Shoes with grip, because Lisbon's cobbles are slippery when wet
 
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |

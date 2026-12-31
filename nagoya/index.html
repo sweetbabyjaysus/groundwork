@@ -97,6 +97,13 @@ ul { margin: 0; padding-left: 18px; display: grid; gap: 10px; max-width: 78ch; }
 li::marker { color: var(--line); }
 p { max-width: 78ch; }
 .spec { list-style: none; margin: 6px 0 0; padding: 0; font-size: 14px; gap: 2px; }
+.climate { margin: 12px 0 16px; max-width: 460px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+.climate svg { display: block; width: 100%; height: auto; font-family: var(--body); }
+.cl-h { font-size: 13px; font-weight: 600; fill: var(--ink); } .cl-v { font-size: 13px; font-weight: 600; fill: var(--ink); }
+.cl-tick { font-size: 10.5px; fill: var(--muted); text-anchor: middle; } .cl-grid { stroke: var(--line); stroke-width: 1; }
+.cl-on { fill: var(--accent); } .cl-off { fill: var(--line); }
+.cl-dark { fill: #34363a; stroke: var(--line); } .cl-light { fill: #f6dfa6; stroke: var(--line); }
+.cl-in-dark { font-size: 11.5px; fill: #f1eee7; } .cl-in-light { font-size: 11.5px; fill: #1f1f1f; }
 .spec li { margin: 0; padding-left: 12px; position: relative; }
 .spec li::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
 .consensus { margin: 6px 0 0; padding: 8px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; font-size: 14px; }
