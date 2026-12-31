@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 8, S: 91, U: 11}
+verification_summary: {V: 10, S: 89, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -38,8 +38,8 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
 - By metro and taxi: the yellow line to [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw), then 6 min by car. [S] (2026-12-27)
 - On foot from the metro: about 26 min from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) or [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), the last two stops on the yellow line. [S] (2026-12-27)
 - 2 hours before: be at the venue. Check your weight on the test scale, warm up, then check it again. [V] (2026-12-31)
-- 1 hour before: IBJJF asks you to be in the bullpen 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You weigh in once, in your gi, right before your first match. [S] (2026-12-27)
-- After your last match: if you make the podium, open class sign-up closes 15 min after you collect your medal. Then [eat](#s5) and [recover](#s6). [S] (2026-12-27)
+- 1 hour before: IBJJF asks you to be in the bullpen 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You weigh in once, in your gi, right before your first match. [V] (2026-12-31)
+- After your last match: if you make the podium, open class sign-up closes 15 min after you collect your medal. Then [eat](#s5) and [recover](#s6). [V] (2026-12-31)
 
 ## Useful information
 - Emergency: call **112** for an ambulance, the police or fire. It is free and works 24 hours a day. [V] (2026-12-31)
