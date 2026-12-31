@@ -24,7 +24,7 @@ The Europeans are not in central Lisbon. The hall is in Odivelas, north of the c
 We wrote this guide from research and have not checked it on site yet. Each line shows its source date, and we will update the guide through the event.
 
 ## Fight-day plan
-M is the time of your first match. IBJJF publishes the final schedule and brackets on 12 January. Until then, the [pre-schedule](#s1) gives your day, not your time. The times below count back from M.
+M is the time of your first match. IBJJF publishes the final schedule and brackets on 12 January. Until then, the [pre-schedule](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027/pre_schedule) gives your day, not your time. The times below count back from M.
 - The night before: check your time on [Mat Call](https://matcall.app/) or the [IBJJF bracket site](https://www.bjjcompsystem.com/). Weigh yourself in your gi and belt. Then pack: [V] (2026-12-31)
   > Government photo ID, a valid IBJJF membership card, or the QR code in the IBJJF app
   > Two gis, belt, mouthguard, shoes
@@ -55,21 +55,7 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
   > Professor corrections: 5–6 Jan
   > Check day: 8 Jan, 17:00
   > Final schedule and brackets: 12 Jan
-- This table shows who fights on which day. IBJJF says to be ready to compete at any time that day. [S] (2026-12-26)
-
-| Day | Fighting that day |
-|---|---|
-| Wed 13 Jan | White: Master, all ages; Blue: Master 1 female; Blue: Masters 2–3; Blue: Masters 4–7 female |
-| Thu 14 Jan | Blue: Masters 1 and 4–7 male; Purple: Master 1 male; Purple: Master 2 |
-| Fri 15 Jan | Purple: Master 1 female; Purple: Masters 3–7; Brown: Masters 1–3 male |
-| Sat 16 Jan | Brown: Masters 1–3 female; Brown: Master 4; Black: Master 1 female; Black: Masters 2–3 |
-| Sun 17 Jan | Brown: Masters 6–7; Black: Master 1 male; Black: Masters 4–7 |
-| Mon 18 Jan | White: Adult male, Rooster to Heavy; Blue: Adult female; Brown: Master 5 |
-| Tue 19 Jan | White: Adult male, Super Heavy and Ultra Heavy; White: Adult female; Blue: Adult male, Rooster to Middle |
-| Wed 20 Jan | Blue: Adult male, Medium Heavy to Ultra Heavy and Open Class; Purple: Adult female; Purple: Adult male, Rooster to Middle |
-| Thu 21 Jan | White: Juvenile 1–2; Blue: Juvenile 1 male, Rooster to Light and Open Class Light; Blue: Juvenile 1 female; Purple: Adult male, Medium Heavy to Ultra Heavy and Open Class; Brown: Adult |
-| Fri 22 Jan | Blue: Juvenile 2 male, Rooster to Light and Open Class Light; Blue: Juvenile 2 female; Purple: Juvenile 1–2; Black: Adult |
-| Sat 23 Jan | Blue: Juvenile 1–2 male, Middle to Ultra Heavy and Open Class Heavy; Black: Adult, finals |
+- The [IBJJF pre-schedule](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027/pre_schedule) shows who fights on which day. IBJJF says to be ready to compete at any time that day. [S] (2026-12-26)
 
 - The pre-schedule can still change. Check it again on 12 January, before you book anything you can't move. [V] (2026-12-31)
 - Adult male black belts in brackets of 9 or more can weigh in on Friday, 10:00–17:00. The event page doesn't say which Friday, so ask IBJJF before you plan around it. [S] (2026-12-27)
