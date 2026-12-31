@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 7, S: 92, U: 11}
+verification_summary: {V: 8, S: 91, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -43,7 +43,7 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
 
 ## Useful information
 - Emergency: call **112** for an ambulance, the police or fire. It is free and works 24 hours a day. [V] (2026-12-31)
-- Health advice line, SNS 24: **808 24 24 24**, 24 hours a day. [S] (2026-12-27)
+- Health advice line, SNS 24: **808 24 24 24**, 24 hours a day. [V] (2026-12-31)
 - The nearest hospital with a 24-hour emergency department is [Hospital Beatriz Ângelo](https://www.google.com/maps/search/?api=1&query=Hospital%20Beatriz%20%C3%82ngelo&query_place_id=ChIJVRU29jotGQ0R_zeg-xLw8nk) in Loures, 8 min by car from the venue. [V] (2026-12-31)
 - Hospital phone: **+351 21 984 7200**. [V] (2026-12-31)
 - [Farmácia Reis Barata](https://www.google.com/maps/search/?api=1&query=Farm%C3%A1cia%20Reis%20Barata%20Odivelas&query_place_id=ChIJpcwwtfQxGQ0RjtHIzqtTr38) in Odivelas is open 24 hours: **+351 21 937 0246**. [V] (2026-12-31)
@@ -494,6 +494,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2026-12-31 | Test scale step, emergency number, SNS 24, hospital, 24-hour pharmacy | V | 2026-12-31 |
 | 2026-12-31 | Night-before checks and pack list, including the QR code in the IBJJF app as ID | V | 2026-12-31. The [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) names photo ID and the membership card, not the QR code |
 | 2026-12-27 | Event dates, rules on the day, fees, capacity | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
 | 2026-12-26 | Day split | S | IBJJF pre-schedule, linked from the event page |
