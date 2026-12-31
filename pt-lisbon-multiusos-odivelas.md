@@ -12,38 +12,41 @@ events: [ibjjf-european-2027]
 nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
-last_updated: 2026-12-27
-verification_summary: {V: 0, S: 98, U: 13}
+last_updated: 2026-12-31
+verification_summary: {V: 8, S: 91, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
 # Pavilhão Multiusos de Odivelas, Lisbon
 
-The Europeans are not in central Lisbon. The hall is in Odivelas, north of the city, and it is a 26-min walk from the nearest metro station. No hotel near it meets our minimum. Sleep on the metro's yellow line, and plan how you will cover the last 2 km.
+The Europeans are not in central Lisbon. The hall is in Odivelas, north of the city, and it is a 26-min walk from the nearest metro station. No hotel near it meets our minimum. The hotels we list are near the metro's yellow line, and the [fight-day plan](#plan) lists the ways to reach the hall from there.
 
 We wrote this guide from research and have not checked it on site yet. Each line shows its source date, and we will update the guide through the event.
 
 ## Fight-day plan
 M is the time of your first match. IBJJF publishes the final schedule and brackets on 12 January. Until then, the [pre-schedule](#s1) gives your day, not your time. The times below count back from M.
-- The night before: check your time on [Mat Call](https://matcall.app/) or the [IBJJF bracket site](https://www.bjjcompsystem.com/). Weigh yourself in your gi and belt. Then pack: [S] (2026-12-27)
-  > Government photo ID or IBJJF membership card
-  > Two gis, belt, mouthguard, slides
+- The night before: check your time on [Mat Call](https://matcall.app/) or the [IBJJF bracket site](https://www.bjjcompsystem.com/). Weigh yourself in your gi and belt. Then pack: [V] (2026-12-31)
+  > Government photo ID, a valid IBJJF membership card, or the QR code in the IBJJF app
+  > Two gis, belt, mouthguard, shoes
   > Adult black belts: one royal blue gi and one white gi
-  > Your own food, to eat outside: IBJJF doesn't allow food in the venue
+  > Your own food, to eat outside: the [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) says food is not permitted inside the venue
   > Everything must pass the [uniform rules](https://ibjjf.com/uniform)
-- 4 hours before: eat a light, easy meal near your hotel. Choose mostly carbs with some protein, and keep fat, fibre and salt low. Don't try anything new. [Food](#s5) lists supermarkets and restaurants. `[U]`
-- 3 hours before: leave your hotel. By taxi, Uber or Bolt it is 16–19 min from the hotels we list, in 08:00 traffic. [S] (2026-12-27)
-- By metro and bus: take the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), then bus 736 for 3 stops to "Odivelas (B. Dr. Lima Pimentel)", then walk 10 min. Allow 39–44 min from Entre Campos or Campo Pequeno, and leave one bus early. [S] (2026-12-27)
-- 2 hours before: be at the venue. Check your weight on the test scale, warm up, then check it again. `[U]`
-- 1 hour before: be in the bullpen, the waiting area next to the mats. IBJJF wants you there 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You weigh in once, in your gi, right before your first match. [S] (2026-12-27)
-- After your last match: open class sign-up closes 15 min after you collect your medal. Then [eat](#s5) and [recover](#s6). [S] (2026-12-27)
+- 3 hours before: eat a light, easy meal near your hotel. Choose mostly carbs with some protein, and keep fat, fibre and salt low. Don't try anything new. [Food](#s5) lists supermarkets and restaurants. [V] (2026-11-26)
+- By taxi, Uber or Bolt: 16–20 min from the hotels we list, in 08:00 traffic. [S] (2026-12-27) Our fare estimate from Entre Campos: €8–12 · US$9–13. `[U]`
+- By metro and bus: from Entre Campos or Campo Pequeno, the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), bus 736 for 3 stops to "Odivelas (B. Dr. Lima Pimentel)", then a 10-min walk. The trip takes 39–44 min. [S] (2026-12-27)
+- By one bus from Entre Campos: the 736 runs to the same stop with no change. It takes 47–54 min on weekday mornings and 43–45 min at weekends. [S] (2026-12-27)
+- By metro and taxi: the yellow line to [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw), then 6 min by car. [S] (2026-12-27)
+- On foot from the metro: about 26 min from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) or [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), the last two stops on the yellow line. [S] (2026-12-27)
+- 2 hours before: be at the venue. Check your weight on the test scale, warm up, then check it again. [V] (2026-12-31)
+- 1 hour before: IBJJF asks you to be in the bullpen 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You weigh in once, in your gi, right before your first match. [S] (2026-12-27)
+- After your last match: if you make the podium, open class sign-up closes 15 min after you collect your medal. Then [eat](#s5) and [recover](#s6). [S] (2026-12-27)
 
 ## Useful information
-- Emergency: call **112** for an ambulance, the police or fire. It is free and works 24 hours a day. [S] (2026-12-27)
-- Health advice line, SNS 24: **808 24 24 24**, 24 hours a day. [S] (2026-12-27)
-- The nearest hospital with a 24-hour emergency department is [Hospital Beatriz Ângelo](https://www.google.com/maps/search/?api=1&query=Hospital%20Beatriz%20%C3%82ngelo&query_place_id=ChIJVRU29jotGQ0R_zeg-xLw8nk) in Loures, 8 min by car from the venue. [S] (2026-12-27)
-- Hospital phone: **+351 21 984 7200**. [S] (2026-12-27)
-- [Farmácia Reis Barata](https://www.google.com/maps/search/?api=1&query=Farm%C3%A1cia%20Reis%20Barata%20Odivelas&query_place_id=ChIJpcwwtfQxGQ0RjtHIzqtTr38) in Odivelas is listed as open 24 hours: **+351 21 937 0246**. [S] (2026-12-27)
+- Emergency: call **112** for an ambulance, the police or fire. It is free and works 24 hours a day. [V] (2026-12-31)
+- Health advice line, SNS 24: **808 24 24 24**, 24 hours a day. [V] (2026-12-31)
+- The nearest hospital with a 24-hour emergency department is [Hospital Beatriz Ângelo](https://www.google.com/maps/search/?api=1&query=Hospital%20Beatriz%20%C3%82ngelo&query_place_id=ChIJVRU29jotGQ0R_zeg-xLw8nk) in Loures, 8 min by car from the venue. [V] (2026-12-31)
+- Hospital phone: **+351 21 984 7200**. [V] (2026-12-31)
+- [Farmácia Reis Barata](https://www.google.com/maps/search/?api=1&query=Farm%C3%A1cia%20Reis%20Barata%20Odivelas&query_place_id=ChIJpcwwtfQxGQ0RjtHIzqtTr38) in Odivelas is open 24 hours: **+351 21 937 0246**. [V] (2026-12-31)
 
 ## 1. Venue & schedule
 - The event is at capacity. IBJJF is only taking names on its waiting lists. [S] (2026-12-27)
@@ -83,13 +86,10 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
   > Entre Campos and Campo Pequeno (zone 1): €16 · US$17 by day, €19 · US$20 at night
   > Príncipe Real and the centre (zone 2): €19 · US$20 by day, €23 · US$25 at night
 - If your passport is from outside the EU, border control takes your photo and fingerprints on your first entry. The queue is longest from 05:00 to 09:30. [S] (2026-11)
+- By car from the airport straight to the hall: 22 min. [S] (2026-12-27)
 
-### To the venue
-- Don't plan to walk from the metro in the morning. It is about 26 min on foot from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) or [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), the last two stops on the yellow line. [S] (2026-12-27)
-- By metro and bus: take the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), then bus 736 for 3 stops, then walk 10 min. It takes 39–44 min from Entre Campos or Campo Pequeno. [S] (2026-12-27)
-- By one bus: the 736 also runs from Entre Campos to the same stop, with no change. It takes 47–54 min on weekday mornings and 43–45 min at weekends. [S] (2026-12-27)
-- By metro and taxi: the ride is 6 min by car from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) station to the hall. [S] (2026-12-27)
-- By taxi, Uber or Bolt all the way: the ride is 16–19 min from the hotels at 08:00, and 22 min from the airport. [S] (2026-12-27) Our estimate from Entre Campos is €8–12 · US$9–13. `[U]`
+### At the hall
+Routes to the hall from the hotels and the metro are in the [fight-day plan](#plan).
 - Going back: the same bus stop is an 8-min walk from the hall, and the 736 takes 34–44 min to Entre Campos, walk included. By car it is 14 min at midday and 18 min at 18:00. [S] (2026-12-27)
 
 ### Metro and bus fares
@@ -494,6 +494,8 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2026-12-31 | Test scale step, emergency number, SNS 24, hospital, 24-hour pharmacy | V | 2026-12-31 |
+| 2026-12-31 | Night-before checks and pack list, including the QR code in the IBJJF app as ID | V | 2026-12-31. The [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) names photo ID and the membership card, not the QR code |
 | 2026-12-27 | Event dates, rules on the day, fees, capacity | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
 | 2026-12-26 | Day split | S | IBJJF pre-schedule, linked from the event page |
 | 2026-11-10 | Weigh-in and gi rules | S | IBJJF Rules v6.1 (Jun 2024) |
