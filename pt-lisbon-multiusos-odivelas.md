@@ -56,7 +56,6 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
   > Check day: 8 Jan, 17:00
   > Final schedule and brackets: 12 Jan
 - The [IBJJF pre-schedule](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027/pre_schedule) shows who fights on which day. IBJJF says to be ready to compete at any time that day. [S] (2026-12-26)
-
 - The pre-schedule can still change. Check it again on 12 January, before you book anything you can't move. [V] (2026-12-31)
 - Adult male black belts in brackets of 9 or more can weigh in on Friday, 10:00–17:00. The event page doesn't say which Friday, so ask IBJJF before you plan around it. [S] (2026-12-27)
 - Adult black belts need both a royal blue gi and a white gi from the quarter-finals on. [S] (2026-12-27)
