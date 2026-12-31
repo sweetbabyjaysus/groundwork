@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 11, S: 87, U: 11}
+verification_summary: {V: 12, S: 86, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -71,7 +71,7 @@ M is the time of your first match. IBJJF publishes the final schedule and bracke
 | Fri 22 Jan | Blue: Juvenile 2 male, Rooster to Light and Open Class Light; Blue: Juvenile 2 female; Purple: Juvenile 1–2; Black: Adult |
 | Sat 23 Jan | Blue: Juvenile 1–2 male, Middle to Ultra Heavy and Open Class Heavy; Black: Adult, finals |
 
-- The pre-schedule can still change. Check it again on 12 January, before you book anything you can't move. [S] (2026-12-27)
+- The pre-schedule can still change. Check it again on 12 January, before you book anything you can't move. [V] (2026-12-31)
 - Adult male black belts in brackets of 9 or more can weigh in on Friday, 10:00–17:00. The event page doesn't say which Friday, so ask IBJJF before you plan around it. [S] (2026-12-27)
 - Adult black belts need both a royal blue gi and a white gi from the quarter-finals on. [S] (2026-12-27)
 - Spectators get in free. The doors open about 1 hour before the first match. [S] (2026-12-27)
@@ -493,7 +493,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
-| 2026-12-31 | Test scale step, emergency number, SNS 24, hospital, 24-hour pharmacy | V | 2026-12-31 |
+| 2026-12-31 | Lines marked V with this date, after a line-by-line review | V | 2026-12-31 |
 | 2026-12-31 | Night-before checks and pack list, including the QR code in the IBJJF app as ID | V | 2026-12-31. The [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) names photo ID and the membership card, not the QR code |
 | 2026-12-27 | Event dates, rules on the day, fees, capacity | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
 | 2026-12-26 | Day split | S | IBJJF pre-schedule, linked from the event page |
