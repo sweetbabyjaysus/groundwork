@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2026-12-31
-verification_summary: {V: 15, S: 82, U: 11}
+verification_summary: {V: 15, S: 90, U: 12}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -226,6 +226,61 @@ These are in the old centre, for the nights when you no longer need the venue. A
   + Excellent breakfast and friendly staff
   + Well placed on the main avenue
 
+### After your last match: Chiado, Lapa, Amoreiras and Alfama
+These five are also for the nights when you no longer need the venue. A taxi to the hall takes 19–29 min. We could not find prices for the event dates, so check them for your own nights. `[U]`
+- [**Hotel do Chiado**](https://www.google.com/maps/search/?api=1&query=Hotel%20do%20Chiado&query_place_id=ChIJyZZnitM0GQ0RxLn9bwKOePk) [S] (2026-12-31)
+  > Google 4.6 (617 reviews)
+  > R. Nova do Almada 114, 2 min walk from Baixa-Chiado metro
+  > Suits you if you want to walk to everything
+  > Rooftop bar and restaurant
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Reviewers praise the location most
+  + Clean, comfortable rooms and a good breakfast
+  + One Nov 2026 guest had slow answers from the front desk
+- [**Heritage As Janelas Verdes**](https://www.google.com/maps/search/?api=1&query=Heritage%20As%20Janelas%20Verdes&query_place_id=ChIJg9zvB4EzGQ0RkpUC1YwbFJc) [S] (2026-12-31)
+  > Google 4.7 (492 reviews)
+  > R. das Janelas Verdes 47, Lapa
+  > Suits you if you want quiet and sleep
+  > Front desk open 24 hours
+  > Buffet breakfast included, according to guests
+  > No metro nearby. By tram to Chiado: line 25, 20 min door to door
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Large, quiet rooms with comfortable beds
+  + Kind staff at any hour
+  + A library with drinks and a view of the river
+- [**Dear Lisbon Palace Chiado**](https://www.google.com/maps/search/?api=1&query=Dear%20Lisbon%20Palace%20Chiado&query_place_id=ChIJ75IlzX40GQ0RuPqYxL2J4Lg) [S] (2026-12-31)
+  > Google 4.7 (228 reviews)
+  > R. Ivens 35, 1 min walk from Baixa-Chiado metro
+  > Suits you if you prefer a small guesthouse
+  > Reception 08:00–17:00
+  > No lift, according to guests
+  > Below our minimum of 300 reviews
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Staff who help with everything
+  + An excellent breakfast
+  + Large rooms in an old building
+- [**Hotel das Amoreiras**](https://www.google.com/maps/search/?api=1&query=Hotel%20das%20Amoreiras&query_place_id=ChIJ_zbkTrczGQ0R5UHvTIX0gTo) [S] (2026-12-31)
+  > Google 4.8 (193 reviews)
+  > Praça das Amoreiras 34, 6 min walk from Rato metro
+  > Suits you if you want to spend more on a calm stay
+  > 11 min walk from Five Elements Rato
+  > No spa or gym
+  > Below our minimum of 300 reviews
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Service is the first thing reviewers mention
+  + A quiet square with a garden
+  + Beautiful rooms, but small ones with little storage
+- [**Dalma Old Town Suites**](https://www.google.com/maps/search/?api=1&query=Dalma%20Old%20Town%20Suites&query_place_id=ChIJg8cRJHY0GQ0Ra8y0kUmPc74) [S] (2026-12-31)
+  > Google 4.6 (320 reviews)
+  > Rua dos Cegos 6, Alfama, on a steep hill
+  > Suits you if you are a group who will cook
+  > Apartments with a kitchenette
+  > Reception 08:00–24:00
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Friendly, helpful staff
+  + Pretty rooms close to the castle
+  + One Jun 2026 guest found mould in the shower and stained bedding
+
 ## 5. Food
 Minimum requirements for a restaurant:
 > 4.3 or better on Google, with 250+ reviews
@@ -381,6 +436,12 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 
 ## 7. Training
 - Ask before you go. Several academies open their mats to competitors in Europeans week, but we have not confirmed this year's times. `[U]`
+- Which academy fits: [S] (2026-12-31)
+  > Near the venue: BPT Odivelas or RIO21
+  > Before 08:00: RIO21 from 06:15, Alliance from 07:00
+  > Saturday open mat: BPT Odivelas, 10:00–11:30
+  > Sunday: Five Elements, 10:00–11:00
+  > Near the airport: Alliance
 - [**Five Elements Jiu-Jitsu, Rato**](https://www.google.com/maps/search/?api=1&query=Five%20Elements%20Jiu-Jitsu%2C%20Rato&query_place_id=ChIJfZlwsWUzGQ0RgQ2ygqouaww) [S] (2026-12-27)
   > Google 5.0 (404 reviews)
   > R. do Sol ao Rato 59A, near Rato, the last stop on the yellow line
@@ -419,10 +480,39 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   + Two large mat areas
   + Welcoming to beginners and advanced students
   + Easy to reach, with parking
-- [**BPT Odivelas**](https://www.google.com/maps/search/?api=1&query=BPT%20Odivelas&query_place_id=ChIJx3AmQKAzGQ0R_omTYZgmiCs) [S] (2026-12-27)
+- [**Alliance Jiu-Jitsu, Parque das Nações**](https://www.google.com/maps/search/?api=1&query=Alliance%20Jiu-Jitsu%2C%20Parque%20das%20Na%C3%A7%C3%B5es&query_place_id=ChIJM_vrvhAxGQ0RuCX9TclHLGc) [S] (2026-12-31)
+  > Google 5.0 (184 reviews)
+  > R. Alm. Gago Coutinho 19B, 5 min walk from Moscavide metro
+  > 13 min by taxi from the airport, 15 min by taxi from the venue
+  > Mon–Fri 07:00–21:30, Sat 07:00–12:30, closed Sundays
+  > Changing rooms and showers
+  > +351 924 851 474
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Visitors say the team made them welcome
+  + One guest trained here several times during the 2025 Europeans
+  + Clean mats and high-level sparring
+- [**RIO21, Ramada**](https://www.google.com/maps/search/?api=1&query=RIO21%2C%20Ramada&query_place_id=ChIJez_VKO4tGQ0Rhdery6i6yVQ) [S] (2026-12-31)
+  > Google 4.9 (106 reviews)
+  > Av. Amália Rodrigues 30, Loja A
+  > 49 min walk from the venue, 5 min by taxi
+  > Mon–Fri from 06:15, last class 20:30 or 21:30
+  > Sat 10:00 class, 11:00 sparring
+  > Sparring: Tue and Thu 13:00 and 21:30, Fri 07:30, 13:00 and 20:30
+  > The first class is free, and the academy lends you a gi
+  > Google lists Sunday hours, but the academy’s timetable has no Sunday class
+  > Showers and a weights room
+  > +351 916 995 642
+  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  + Experienced, attentive coaches
+  + One Jan 2026 visitor trained here to prepare for a competition
+  + A friendly room for adults and families
+- [**BPT Odivelas**](https://www.google.com/maps/search/?api=1&query=BPT%20Odivelas&query_place_id=ChIJx3AmQKAzGQ0R_omTYZgmiCs) [S] (2026-12-31)
   > Google 5.0 (39 reviews)
   > R. de Angola 1, Olival Basto
-  > 33 min walk from the venue, the closest gym we found
+  > 36 min walk from the venue, 8 min by taxi
+  > Mon–Fri 09:30–11:00 and evenings until 22:00, closed Sundays
+  > Open mat Sat 10:00–11:30
+  > You can book a free trial class on its website, which is in Portuguese
   > +351 965 550 579
   Consensus (5 reviews: 5 pt Google, 12/2026):
   + Experienced coaches
@@ -483,6 +573,9 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2026-12-31 | Five more hotels, Alliance, RIO21: ratings, hours, addresses, 10 reviews each | S | Google Places API (New) |
+| 2026-12-31 | Travel times for the added hotels and academies, for 14 Jan 2027 | S | Google Routes API |
+| 2026-12-31 | RIO21 and BPT Odivelas timetables | S | [rio21lisboa.com](https://www.rio21lisboa.com/); [bptodivelas.com](https://bptodivelas.com/) |
 | 2026-12-31 | Costs: London flights | S | [momondo London–Lisbon](https://www.momondo.co.uk/flights/london/lisbon): January returns around 131 pounds, typical range 74–150 |
 | 2026-12-31 | Costs: middle hotel price | S | Event-week prices in dollars a night: Hotel Alif 65 and Hotel 3K Europa 93 (trivago), Turim Ibéria 135, NH Campo Grande 144 |
 | 2026-12-31 | Lines marked V with this date, after a line-by-line review | V | 2026-12-31 |
