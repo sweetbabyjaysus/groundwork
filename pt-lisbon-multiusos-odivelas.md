@@ -452,19 +452,20 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 - Pickpockets work on public transport and in busy tourist areas. Keep your passport and phone in a zipped inside pocket. [S] (2026-08)
 
 ## 10. Costs
-An example for one competitor, 4 nights in one room at NH Lisboa Campo Grande, without flights. These are quotes and our estimates, not money we spent. `[U]`
+An example for one competitor who flies from London and stays 4 nights. The hotel price is the middle of the event-week prices we found for four of the hotels we list, which run from US$65 to US$144 a night. These are quotes and our estimates, not money we spent. Checked bags and the trip to your home airport are not included. `[U]`
 
 | Item | Details | US$ |
 |---|---|---|
 | Registration | IBJJF, by date of entry (charged in USD) | 140–186 |
-| Hotel | 135 euros a night, 4 nights | 578 |
+| Flights | London to Lisbon and back, 131 pounds, the usual January price | 166 |
+| Hotel | Middle price, 114 dollars a night, 4 nights | 456 |
 | City tax | 4 euros a night | 17 |
-| Airport taxi | 16 euros, one way | 17 |
+| Airport taxi | 16 euros, one way, with the metro back | 17 |
 | Metro | 1.99 euros a ride, 10 rides | 21 |
 | Food | 30 euros a day, 4 days (our estimate) | 128 |
-| **Total** | | **901–947** |
+| **Total** | | **945–991** |
 
-USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
+USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 30 Dec 2026. [S] (2026-12-30)
 
 ## 12. Climate
 | When | High / low | Rain | Sunrise |
@@ -482,6 +483,8 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026. [S] (2026-12-24)
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2026-12-31 | Costs: London flights | S | [momondo London–Lisbon](https://www.momondo.co.uk/flights/london/lisbon): January returns around 131 pounds, typical range 74–150 |
+| 2026-12-31 | Costs: middle hotel price | S | Event-week prices in dollars a night: Hotel Alif 65 and Hotel 3K Europa 93 (trivago), Turim Ibéria 135, NH Campo Grande 144 |
 | 2026-12-31 | Lines marked V with this date, after a line-by-line review | V | 2026-12-31 |
 | 2026-12-31 | Night-before checks and pack list, including the QR code in the IBJJF app as ID | V | 2026-12-31. The [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) names photo ID and the membership card, not the QR code |
 | 2026-12-27 | Event dates, rules on the day, fees, capacity | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
