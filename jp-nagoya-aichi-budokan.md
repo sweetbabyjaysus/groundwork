@@ -34,7 +34,7 @@ M is the time of your first match. IBJJF publishes the schedule 1–2 days befor
 - By train from Nagoya Station: Aonami Line to Kohoku (about 12 min), then a 12-min walk to the door. Hotel Resol to the door took us 46 min, mostly walking inside Nagoya Station. [V] (on site, 2026-12)
 - By train from Kanayama: Meiko Line to Tokai-dori, then walk or take a city bus to the "Budokan" stop at the door. Google Maps times matched ours. [V] (on site, 2026-12)
 - By train from Fushimi or Sakae: subway to Nagoya Station, then the Aonami Line as above. [V] (2026-12-16)
-- 90 minutes before: be at the venue. Check your weight on the test scale, warm up, then check it again. When your name appears on the board, go for the uniform check, registration and weigh-in. Then you wait in the "on deck" area. [V] (2026-12-16)
+- 90 minutes before: be at the venue. Check your weight on the test scale, warm up, then check it again. When your name appears on the board, go for the uniform check, registration and weigh-in. You get one step on the scale, and if you are over, you are out. The [IBJJF rule book](https://ibjjf.com/books-videos) has the full rules. Then you wait in the "on deck" area. [V] (2026-12-16)
 - After your last match: don't stay at the venue. There is little to eat or do nearby, so [eat](#s5) and [recover](#s6) near your hotel. [V] (2026-11-26)
 
 ## Useful information

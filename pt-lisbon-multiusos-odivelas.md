@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2027-01-02
-verification_summary: {V: 27, S: 77, U: 11}
+verification_summary: {V: 27, S: 78, U: 10}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -38,7 +38,7 @@ M is the time of your first match. The times below count back from M.
 - By metro and taxi: the yellow line to [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw), then 6 min by car. [S] (2026-12-27)
 - On foot from the metro: about 26 min from [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw) or [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), the last two stops on the yellow line. [S] (2026-12-27)
 - 2 hours before: be at the venue. Check your weight on the test scale, warm up, then check it again. [V] (2026-12-31)
-- 1 hour before: IBJJF asks you to be in the bullpen 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You weigh in once, in your gi, right before your first match. [V] (2026-12-31)
+- 1 hour before: IBJJF asks you to be in the bullpen 1 hour before your division's estimated start. Watch the screens, because they are the only official call. You get one step on the scale, in your gi, right before your first match. If you are over, you are out. The [IBJJF rule book](https://ibjjf.com/books-videos) has the full rules. [V] (2026-12-31)
 - After your last match: if you make the podium, open class sign-up closes 15 min after you collect your medal. Then [eat](#s5) and [recover](#s6). [V] (2026-12-31)
 
 ## Useful information
@@ -459,7 +459,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Price not confirmed `[U]`
 
 ## 7. Training
-- Several academies open their mats to competitors in Europeans week. We have not confirmed this year's times. `[U]`
+- Some academies open their mats to competitors in Europeans week. Check their Instagram pages for this year's times. [S] (2027-01-02)
 - Which academy fits: [S] (2026-12-31)
   > Near the venue: BPT Odivelas or RIO21
   > Before 08:00: RIO21 or Alliance
@@ -472,6 +472,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Mon–Fri 08:00–21:00, Sat 11:00–12:00, Sun 10:00–11:00
   > Rents gis
   > +351 915 267 080
+  > [@five_elements_jiujitsu_lisboa](https://www.instagram.com/five_elements_jiujitsu_lisboa/)
   Consensus (5 reviews: 5 pt Google, 12/2026):
   + Strong training partners and technical coaches
   + Visitors say they were well received
@@ -482,6 +483,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Closed at weekends
   > Drop-in €15 · US$16, with open mats for competitors in Europeans week (rollmap.co)
   > +351 967 599 340
+  > [@gracielisboa_jiujitsu](https://www.instagram.com/gracielisboa_jiujitsu/)
   Consensus (5 reviews: 5 pt Google, 12/2026):
   + Excellent coaches
   + A safe, friendly room
@@ -492,6 +494,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Mon–Fri 09:00–21:30, Sat 09:00–12:00
   > A Jan 2026 visitor says it opened its mats to Europeans competitors
   > +351 911 083 709
+  > [@nova_uniao_lisboa](https://www.instagram.com/nova_uniao_lisboa/)
   Consensus (5 reviews: 5 pt Google, 12/2026):
   + Good facilities, kept very clean
   + Reviewers praise the black belt head coach
@@ -500,6 +503,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Google 4.6 (54 reviews)
   > R. Tomás da Fonseca 42A
   > +351 913 329 778
+  > [@all.about.jiujitsu](https://www.instagram.com/all.about.jiujitsu/)
   Consensus (5 reviews: 4 pt, 1 en Google, 12/2026):
   + Two large mat areas
   + Welcoming to beginners and advanced students
@@ -511,6 +515,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Mon–Fri 07:00–21:30, Sat 07:00–12:30, closed Sundays
   > Changing rooms and showers
   > +351 924 851 474
+  > [@alliancejjpdn_lisboa](https://www.instagram.com/alliancejjpdn_lisboa/)
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
   + Visitors say the team made them welcome
   + One guest trained here several times during the 2025 Europeans
@@ -524,6 +529,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > The first class is free, and the academy lends you a gi
   > Showers and a weights room
   > +351 916 995 642
+  > [@rio21.matriz](https://www.instagram.com/rio21.matriz/)
   Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
   + Experienced, attentive coaches
   + One Jan 2026 visitor trained here to prepare for a competition
@@ -536,6 +542,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > Open mat Sat 10:00–11:30
   > Free trial class, booked on its website in Portuguese
   > +351 965 550 579
+  > [@bptodivelas](https://www.instagram.com/bptodivelas/)
   Consensus (5 reviews: 5 pt Google, 12/2026):
   + Experienced coaches
   + Good for competitors and hobbyists
@@ -591,6 +598,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2027-01-02 | Instagram pages of the seven academies | S | Six from the academy's or team's own website; Alliance from its Instagram listing |
 | 2027-01-02 | TheFork scores and up to 20 recent reviews each, for the six restaurants we found there | S | [TheFork, Odivelas](https://www.thefork.pt/restaurantes/odivelas-c669019) |
 | 2027-01-02 | Six restaurants: Google score × 2 is within 10% of the TheFork score, widest gap 0.6 points | V | Google Places API (New) and TheFork |
 | 2027-01-02 | Queda d'Água, Pizzaria Luzzo, Ciao Cuore: ratings, hours, walk times, 10 reviews each | S | Google Places API (New) and Routes API |
