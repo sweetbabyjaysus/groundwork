@@ -2,7 +2,7 @@
 
 > Field notes for competitors. City guides for IBJJF events: fight-day plan, getting there, where to stay, what to eat around a weight cut, recovery, open mats, costs and the weather.
 
-Every fact carries a tag: [V] confirmed by a competitor, [S] sourced, with a date, and [U] not confirmed yet. Prices are in local currency, then US dollars. Locations are Google Maps links with place IDs.
+Every fact carries a tag: [V] confirmed by a competitor or, for food, by two review sites with scores within 10%, [S] sourced, with a date, and [U] not confirmed yet. Prices are in local currency, then US dollars. Locations are Google Maps links with place IDs.
 
 ## Groundwork: Lisbon
 A guide to Pavilhão Multiusos de Odivelas in Lisbon, Portugal, for the European IBJJF Championship on 13–23 January 2027. It is written from research and has not been checked on site yet.

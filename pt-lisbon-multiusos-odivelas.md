@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2027-01-02
-verification_summary: {V: 21, S: 83, U: 11}
+verification_summary: {V: 27, S: 77, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -321,7 +321,7 @@ Minimum requirements for a restaurant:
   + Fresh pasta, a simple carb meal between fight days
   + Quick, friendly service
   + The tiramisu gets the most praise
-- [**Baía do Peixe**](https://www.google.com/maps/search/?api=1&query=Ba%C3%ADa%20do%20Peixe&query_place_id=ChIJkdNJkqczGQ0R38HhKe_7ksk) [S] (2027-01-02)
+- [**Baía do Peixe**](https://www.google.com/maps/search/?api=1&query=Ba%C3%ADa%20do%20Peixe&query_place_id=ChIJkdNJkqczGQ0R38HhKe_7ksk) [V] (2027-01-02)
   > Google 4.4 (3,234 reviews)
   > [TheFork](https://www.thefork.com/restaurant/baia-do-peixe-campo-pequeno-r72153) 8.7/10 (3,796 ratings)
   > Campo Pequeno, 4 min walk
@@ -332,7 +332,7 @@ Minimum requirements for a restaurant:
   + Friendly staff
   + A few guests found the fish dry or only average
 ### Near the venue
-- [**Queda d'Água**](https://www.google.com/maps/search/?api=1&query=Queda%20d%27%C3%81gua&query_place_id=ChIJV7msv6oyGQ0Rx3RIIlUxCzM) [S] (2027-01-02)
+- [**Queda d'Água**](https://www.google.com/maps/search/?api=1&query=Queda%20d%27%C3%81gua&query_place_id=ChIJV7msv6oyGQ0Rx3RIIlUxCzM) [V] (2027-01-02)
   > Google 4.3 (3,471 reviews)
   > [TheFork](https://www.thefork.com/restaurant/queda-d-agua-odivelas-r817923) 9.2/10 (3,553 ratings)
   > 3 min walk from the venue
@@ -351,7 +351,7 @@ Minimum requirements for a restaurant:
   + Well-seasoned meat, with plenty of sides and vegetables
   + Attentive staff
   + Some cuts came over- or undercooked for one guest
-- [**Pizzaria Luzzo**](https://www.google.com/maps/search/?api=1&query=Pizzaria%20Luzzo&query_place_id=ChIJEXoS7aoyGQ0RkeHNGEtYLEQ) [S] (2027-01-02)
+- [**Pizzaria Luzzo**](https://www.google.com/maps/search/?api=1&query=Pizzaria%20Luzzo&query_place_id=ChIJEXoS7aoyGQ0RkeHNGEtYLEQ) [V] (2027-01-02)
   > Google 4.6 (3,818 reviews)
   > [TheFork](https://www.thefork.com/restaurant/pizzaria-luzzo-odivelas-r383407) 9.0/10 (2,748 ratings)
   > 4 min walk from the venue
@@ -370,7 +370,7 @@ Minimum requirements for a restaurant:
   + Good steak, and fish too
   + Friendly service
   + One guest was charged for starters they did not order, so check the bill
-- [**Ciao Cuore**](https://www.google.com/maps/search/?api=1&query=Ciao%20Cuore&query_place_id=ChIJvxEMqCDNHg0Rsutig-Mdn_A) [S] (2027-01-02)
+- [**Ciao Cuore**](https://www.google.com/maps/search/?api=1&query=Ciao%20Cuore&query_place_id=ChIJvxEMqCDNHg0Rsutig-Mdn_A) [V] (2027-01-02)
   > Google 4.6 (657 reviews)
   > [TheFork](https://www.thefork.com/restaurant/ciao-cuore-colinas-r834190) 9.5/10 (855 ratings)
   > 10 min walk from the venue
@@ -391,7 +391,7 @@ We hope you need a table for the whole team.
   + Juicy roast chicken, the dish to order
   + Fast, friendly service
   + Expect a queue; one reviewer says it moves fast
-- [**Laurentina**](https://www.google.com/maps/search/?api=1&query=Laurentina&query_place_id=ChIJcdrFCgwzGQ0RynXK42fDhx8) [S] (2027-01-02)
+- [**Laurentina**](https://www.google.com/maps/search/?api=1&query=Laurentina&query_place_id=ChIJcdrFCgwzGQ0RynXK42fDhx8) [V] (2027-01-02)
   > Google 4.5 (5,792 reviews)
   > [TheFork](https://www.thefork.com/restaurant/laurentina-o-rei-do-bacalhau-r64379) 9.3/10 (4,747 ratings)
   > 13 min walk from Campo Pequeno
@@ -410,7 +410,7 @@ We hope you need a table for the whole team.
   + A big wrap-around counter, popular with locals
   + Serves food after midnight
   + No reservations, so expect a queue
-- [**Café de São Bento**](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20S%C3%A3o%20Bento&query_place_id=ChIJZ17dkH0zGQ0Rk21Hmay_wD8) [S] (2027-01-02)
+- [**Café de São Bento**](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20S%C3%A3o%20Bento&query_place_id=ChIJZ17dkH0zGQ0Rk21Hmay_wD8) [V] (2027-01-02)
   > Google 4.6 (1,866 reviews)
   > [TheFork](https://www.thefork.com/restaurant/cafe-de-sao-bento-rua-de-sao-bento-r64492) 9.7/10 (7,284 ratings)
   > Open 12:00–15:00 and 18:30–01:00 daily
@@ -592,6 +592,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
 | 2027-01-02 | TheFork scores and up to 20 recent reviews each, for the six restaurants we found there | S | [TheFork, Odivelas](https://www.thefork.pt/restaurantes/odivelas-c669019) |
+| 2027-01-02 | Six restaurants: Google score × 2 is within 10% of the TheFork score, widest gap 0.6 points | V | Google Places API (New) and TheFork |
 | 2027-01-02 | Queda d'Água, Pizzaria Luzzo, Ciao Cuore: ratings, hours, walk times, 10 reviews each | S | Google Places API (New) and Routes API |
 | 2026-12-31 | Five more hotels, Alliance, RIO21: ratings, hours, addresses, 10 reviews each | S | Google Places API (New) |
 | 2026-12-31 | Travel times for the added hotels and academies, for 14 Jan 2027 | S | Google Routes API |
