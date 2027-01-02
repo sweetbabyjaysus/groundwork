@@ -12,8 +12,8 @@ events: [ibjjf-european-2027]
 nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
-last_updated: 2026-12-31
-verification_summary: {V: 18, S: 83, U: 11}
+last_updated: 2027-01-02
+verification_summary: {V: 18, S: 87, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -276,6 +276,7 @@ Minimum requirements for a restaurant:
 > 4.3 or better on Google, with 250+ reviews
 
 - Bread, olives and cheese put on your table are not free. You pay for this couvert only if you asked for it or ate it. [S] (2026-06)
+- [TheFork](https://www.thefork.com) is where people in Portugal book tables and leave reviews. Our links go to its booking pages. [S] (2027-01-02)
 - Many kitchens close from about 15:00 to 19:00. If you finish fighting at 16:00, look for "no break" below. [S] (2026-12-27)
 
 ### Cut day and fight morning: supermarkets
@@ -320,16 +321,27 @@ Minimum requirements for a restaurant:
   + Fresh pasta, a simple carb meal between fight days
   + Quick, friendly service
   + The tiramisu gets the most praise
-- [**Baía do Peixe**](https://www.google.com/maps/search/?api=1&query=Ba%C3%ADa%20do%20Peixe&query_place_id=ChIJkdNJkqczGQ0R38HhKe_7ksk) [S] (2026-12-27)
+- [**Baía do Peixe**](https://www.google.com/maps/search/?api=1&query=Ba%C3%ADa%20do%20Peixe&query_place_id=ChIJkdNJkqczGQ0R38HhKe_7ksk) [S] (2027-01-02)
   > Google 4.4 (3,234 reviews)
+  > [TheFork](https://www.thefork.com/restaurant/baia-do-peixe-campo-pequeno-r72153) 8.7/10 (3,796 ratings)
   > Campo Pequeno, 4 min walk
   > Open 12:00–15:30 and 19:00–23:00 daily
   > €25–50 · US$27–53 a person
-  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  Consensus (30 reviews: 20 TheFork, 5 pt, 5 en Google, 01/2027):
   + Fresh fish and an all-you-can-eat seafood option
   + Friendly staff
-  + Two of the ten found the food only average for the price
+  + A few guests found the fish dry or only average
 ### Near the venue
+- [**Queda d'Água**](https://www.google.com/maps/search/?api=1&query=Queda%20d%27%C3%81gua&query_place_id=ChIJV7msv6oyGQ0Rx3RIIlUxCzM) [S] (2027-01-02)
+  > Google 4.3 (3,471 reviews)
+  > [TheFork](https://www.thefork.com/restaurant/queda-d-agua-odivelas-r817923) 9.2/10 (3,553 ratings)
+  > 3 min walk from the venue
+  > Open 12:00–24:00 daily, no break
+  > €20–45 · US$21–48 a person
+  Consensus (29 reviews: 19 TheFork, 5 pt, 5 en Google, 01/2027):
+  + Most guests praise the seafood and the service
+  + One guest recommends it for group dinners and celebrations
+  + Three of the ten Google guests had a bad meal, a long wait or starters they did not order
 - [**Fogão Gaúcho Odivelas**](https://www.google.com/maps/search/?api=1&query=Fog%C3%A3o%20Ga%C3%BAcho%20Odivelas&query_place_id=ChIJy2DSqKwzGQ0Rzwpc1PCjGEo) [S] (2026-12-27)
   > Google 4.6 (956 reviews)
   > 4 min walk from the venue
@@ -339,6 +351,16 @@ Minimum requirements for a restaurant:
   + Well-seasoned meat, with plenty of sides and vegetables
   + Attentive staff
   + Some cuts came over- or undercooked for one guest
+- [**Pizzaria Luzzo**](https://www.google.com/maps/search/?api=1&query=Pizzaria%20Luzzo&query_place_id=ChIJEXoS7aoyGQ0RkeHNGEtYLEQ) [S] (2027-01-02)
+  > Google 4.6 (3,818 reviews)
+  > [TheFork](https://www.thefork.com/restaurant/pizzaria-luzzo-odivelas-r383407) 9.0/10 (2,748 ratings)
+  > 4 min walk from the venue
+  > Open 12:00–15:00 (Sat–Sun to 15:30) and 19:00–22:30 (Fri–Sat to 23:00)
+  > €15–20 · US$16–21 a person
+  Consensus (29 reviews: 19 TheFork, 5 pt, 5 en Google, 01/2027):
+  + Pizza with a thin, crisp base
+  + Friendly, attentive staff
+  + Two guests warn against the tiramisu
 - [**O Prego do Guedes**](https://www.google.com/maps/search/?api=1&query=O%20Prego%20do%20Guedes&query_place_id=ChIJ-1hRMADNHg0RiaEGeEqHX7I) [S] (2026-12-27)
   > Google 4.6 (317 reviews)
   > 8 min walk from the venue
@@ -348,6 +370,16 @@ Minimum requirements for a restaurant:
   + Good steak, and fish too
   + Friendly service
   + One guest was charged for starters they did not order, so check the bill
+- [**Ciao Cuore**](https://www.google.com/maps/search/?api=1&query=Ciao%20Cuore&query_place_id=ChIJvxEMqCDNHg0Rsutig-Mdn_A) [S] (2027-01-02)
+  > Google 4.6 (657 reviews)
+  > [TheFork](https://www.thefork.com/restaurant/ciao-cuore-colinas-r834190) 9.5/10 (855 ratings)
+  > 10 min walk from the venue
+  > Wed–Sun 12:00–15:00 and 19:00–22:30, Tue dinner only, closed Mondays
+  > €15–30 · US$16–32 a person
+  Consensus (30 reviews: 20 TheFork, 5 pt, 5 en Google, 01/2027):
+  + Pasta, risotto and pizza, praised by most guests
+  + Friendly, quick service
+  + Two guests found the sushi expensive
 ### After your last match
 We hope you need a table for the whole team.
 - [**Restaurante Bonjardim**](https://www.google.com/maps/search/?api=1&query=Restaurante%20Bonjardim&query_place_id=ChIJB0wsKIEzGQ0RHsU0tgF4b-w) [S] (2026-12-27)
@@ -359,15 +391,16 @@ We hope you need a table for the whole team.
   + Juicy roast chicken, the dish to order
   + Fast, friendly service
   + Expect a queue; one reviewer says it moves fast
-- [**Laurentina**](https://www.google.com/maps/search/?api=1&query=Laurentina&query_place_id=ChIJcdrFCgwzGQ0RynXK42fDhx8) [S] (2026-12-27)
+- [**Laurentina**](https://www.google.com/maps/search/?api=1&query=Laurentina&query_place_id=ChIJcdrFCgwzGQ0RynXK42fDhx8) [S] (2027-01-02)
   > Google 4.5 (5,792 reviews)
+  > [TheFork](https://www.thefork.com/restaurant/laurentina-o-rei-do-bacalhau-r64379) 9.3/10 (4,747 ratings)
   > 13 min walk from Campo Pequeno
   > Mon–Sat 12:00–16:00 and 19:00–23:00, closed Sundays
   > €25–50 · US$27–53 a person
-  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
-  + Salt cod is the speciality, with other dishes on request
-  + Good service, apart from one complaint about the front desk
+  Consensus (30 reviews: 20 TheFork, 5 pt, 5 en Google, 01/2027):
+  + Salt cod is the speciality
   + It fills up even on weeknights, so reserve
+  + Seven of the 20 TheFork guests mention high prices or slow service
 - [**Galeto**](https://www.google.com/maps/search/?api=1&query=Galeto&query_place_id=ChIJ_UMbe6AzGQ0RmXqpXqj_DAQ) [S] (2026-12-27)
   > Google 4.3 (7,429 reviews)
   > Saldanha, 10 min walk from Campo Pequeno
@@ -377,11 +410,12 @@ We hope you need a table for the whole team.
   + A big wrap-around counter, popular with locals
   + Serves food after midnight
   + No reservations, so expect a queue
-- [**Café de São Bento**](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20S%C3%A3o%20Bento&query_place_id=ChIJZ17dkH0zGQ0Rk21Hmay_wD8) [S] (2026-12-27)
+- [**Café de São Bento**](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20S%C3%A3o%20Bento&query_place_id=ChIJZ17dkH0zGQ0Rk21Hmay_wD8) [S] (2027-01-02)
   > Google 4.6 (1,866 reviews)
+  > [TheFork](https://www.thefork.com/restaurant/cafe-de-sao-bento-rua-de-sao-bento-r64492) 9.7/10 (7,284 ratings)
   > Open 12:00–15:00 and 18:30–01:00 daily
   > €50 · US$53 or more a person
-  Consensus (10 reviews: 5 pt, 5 en Google, 12/2026):
+  Consensus (28 reviews: 18 TheFork, 5 pt, 5 en Google, 01/2027):
   + Steak in a rich sauce is the dish to order
   + You ring the doorbell to get in
   + Excellent service
@@ -558,6 +592,8 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2027-01-02 | TheFork scores and up to 20 recent reviews each, for the six restaurants we found there | S | [TheFork, Odivelas](https://www.thefork.pt/restaurantes/odivelas-c669019) |
+| 2027-01-02 | Queda d'Água, Pizzaria Luzzo, Ciao Cuore: ratings, hours, walk times, 10 reviews each | S | Google Places API (New) and Routes API |
 | 2026-12-31 | Five more hotels, Alliance, RIO21: ratings, hours, addresses, 10 reviews each | S | Google Places API (New) |
 | 2026-12-31 | Travel times for the added hotels and academies, for 14 Jan 2027 | S | Google Routes API |
 | 2026-12-31 | RIO21 and BPT Odivelas timetables | S | [rio21lisboa.com](https://www.rio21lisboa.com/); [bptodivelas.com](https://bptodivelas.com/) |

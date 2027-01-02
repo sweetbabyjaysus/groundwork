@@ -7,7 +7,7 @@ Every fact carries a tag: [V] confirmed by a competitor, [S] sourced, with a dat
 ## Groundwork: Lisbon
 A guide to Pavilhão Multiusos de Odivelas in Lisbon, Portugal, for the European IBJJF Championship on 13–23 January 2027. It is written from research and has not been checked on site yet.
 
-- [Full guide (Markdown)](pt-lisbon-multiusos-odivelas.md): last updated 2026-12-31. Paste it into your own AI.
+- [Full guide (Markdown)](pt-lisbon-multiusos-odivelas.md): last updated 2027-01-02. Paste it into your own AI.
 - [Web page](https://sweetbabyjaysus.github.io/groundwork/lisbon/)
 - European IBJJF Jiu-Jitsu Championship 2027: 2027-01-13/2027-01-23 (gi): https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027
 
