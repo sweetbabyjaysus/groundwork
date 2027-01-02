@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2027-01-02
-verification_summary: {V: 27, S: 78, U: 10}
+verification_summary: {V: 34, S: 75, U: 9}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -32,7 +32,7 @@ M is the time of your first match. The times below count back from M.
   > Your own food, to eat outside: the [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) says food is not permitted inside the venue
   > Everything must pass the [uniform rules](https://ibjjf.com/uniform)
 - 3 hours before: eat a light, easy meal near your hotel. Choose mostly carbs with some protein, and keep fat, fibre and salt low. Don't try anything new. [Food](#s5) lists supermarkets and restaurants. [V] (2026-11-26)
-- By taxi, Uber or Bolt: 16–20 min from the hotels we list, in 08:00 traffic. [S] (2026-12-27) Our fare estimate from Entre Campos: €8–12 · US$9–13. `[U]`
+- By taxi, Uber or Bolt: 16–20 min from the hotels we list, in 08:00 traffic. [S] (2026-12-27) Our fare estimate for a taxi from Entre Campos, at the 2027 meter rates: €16–21 · US$17–22, highest at weekends. `[U]`
 - By metro and bus: from Entre Campos or Campo Pequeno, the yellow line to [Senhor Roubado](https://www.google.com/maps/search/?api=1&query=Senhor%20Roubado%20metro&query_place_id=ChIJLVFxdKMyGQ0RHRq8lFO-ERY), bus 736 for 3 stops to "Odivelas (B. Dr. Lima Pimentel)", then a 10-min walk. The trip takes 39–44 min. [S] (2026-12-27)
 - By one bus from Entre Campos: the 736 runs to the same stop with no change. It takes 47–54 min on weekday mornings and 43–45 min at weekends. [S] (2026-12-27)
 - By metro and taxi: the yellow line to [Odivelas](https://www.google.com/maps/search/?api=1&query=Odivelas%20metro&query_place_id=ChIJvygjraAyGQ0RffH4tnUsWqw), then 6 min by car. [S] (2026-12-27)
@@ -57,10 +57,11 @@ M is the time of your first match. The times below count back from M.
   > Final schedule and brackets: 12 Jan
 - The [IBJJF pre-schedule](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027/pre_schedule) shows your day, not your time. It can still change, so check it again on 12 January before you book anything you can't move. [V] (2026-12-31)
 - Adult male black belts in brackets of 9 or more can weigh in on Friday 22 January, 10:00–17:00, even if their first match is on Saturday. If you fight on Friday, you weigh in just before your first match. [V] (2026-12-31)
-- Spectators get in free. The doors open about 1 hour before the first match. [S] (2026-12-27)
+- Spectators get in free. The doors open about 1 hour before the first match. [S] (2027-01-02)
 - Visitors say the toilets and changing rooms are clean and there is plenty of parking. They rate the food at the hall as weak and the water as expensive. [V] (2026-12-31)
 - The hall has a warm-up area. The test scale is always near the monitors, less than 20 m away. [V] (2026-12-31)
-- We don't know yet about shoe rules, lockers or phone signal. `[U]`
+- Wear shoes or slides everywhere off the mats. IBJJF can penalise you for walking barefoot. [S] (2024-06)
+- The hall's own rules mention lockers in the changing rooms. We don't know if they are open during the event. `[U]`
 
 ## 3. Logistics
 ### Airport to your hotel
@@ -75,9 +76,10 @@ M is the time of your first match. The times below count back from M.
 - By bus 736: 34–44 min, with an 8-min walk to the stop. By car: 14 min at midday, 18 min at 18:00. [S] (2026-12-27)
 
 ### Metro and bus fares
-- Tap a contactless bank card or phone at the metro gate. [S] (2026-12-27)
+- Tap a contactless bank card or phone at the gate in any metro station. Zapping, which is credit on a €0.50 · US$1 navegante card, is a little cheaper per ride. [S] (2027-01-02)
 - Metro fares from 1 January 2027: [S] (2026-12)
   > Single ride with a bank card: €1.99 · US$2
+  > Single ride with Zapping: €1.79 · US$2
   > 24-hour ticket, metro and Carris buses: €7.55 · US$8
 - The metro runs 06:30–01:00. The yellow line comes about every 4 min on weekday mornings, every 9 min at weekends, and up to every 12 min north of Campo Grande at midday. [S] (2026-12-27)
 - A new circular line, planned for early 2027, may change the yellow line. Check the route map in the week you fly. [S] (2026-11)
@@ -275,9 +277,13 @@ These are for the nights when you no longer need the venue. A taxi to the hall t
 Minimum requirements for a restaurant:
 > 4.3 or better on Google, with 250+ reviews
 
-- Bread, olives and cheese put on your table are not free. You pay for this couvert only if you asked for it or ate it. [S] (2026-06)
+- Many restaurants put bread, olives, paté or cheese on your table before you order. This is called the couvert, and it is not free. [V] (2027-01-02)
+  > Usually €1–5 · US$1–5 per item
+  > If you don't want it, say "Não queremos, obrigado" (women say "obrigada"): "We don't want it, thank you"
+  > You can also leave it untouched
+- By law, a restaurant can charge you for couvert only if you asked for it, ate it or opened it, such as a butter pack. The price must be on the price list, so check the bill. [S] (2026-06)
 - [TheFork](https://www.thefork.com) is where people in Portugal book tables and leave reviews. Our links go to its booking pages. [S] (2027-01-02)
-- Many kitchens close from about 15:00 to 19:00. If you finish fighting at 16:00, look for "no break" below. [S] (2026-12-27)
+- Many kitchens close from about 15:00 to 19:00. If you finish fighting at 16:00, look for "no break" below. [V] (2027-01-02)
 
 ### Cut day and fight morning: supermarkets
 - Near the hotels, for rice cakes, bananas, yoghurt and water: [S] (2026-12-27)
@@ -551,18 +557,18 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 ## 8. Practical
 ### Local manners
 - Greet people with "bom dia" before noon and "boa tarde" after it. [S] (2026-08)
-- Don't start in Spanish. Most people you meet speak English, and Spanish can sound insensitive. [S] (2026-08)
+- Don't start in Spanish. Most people you meet speak English, and Spanish can sound insensitive. [V] (2027-01-02)
 - A door marked PUXE means pull, not push. [V] (2027-01-02)
-- Tips are small here. Locals round up or leave some change. [S] (2026-08)
+- Tips are small here. Locals round up or leave some change. [V] (2027-01-02)
 ### Phrases
 - Four useful phrases: [V] (2027-01-02)
   > Excuse me: Com licença
   > The bill, please: A conta, por favor
-  > No, thank you (for the bread and olives): Não, obrigado (men) or obrigada (women)
+  > No, thank you: Não, obrigado (men) or obrigada (women)
   > Where is the scale?: Onde está a balança?
 ### Shops and money
-- Tap water is safe to drink, and a restaurant will bring it if you ask. [S] (2026-08)
-- Some small businesses only take cash. [S] (2026-08)
+- Tap water is safe to drink, and a restaurant will bring it if you ask. [V] (2027-01-02) It is free when you eat there. [S] (2026-06)
+- Some small businesses only take cash. [V] (2027-01-02)
 - Sports shop for tape, slides and a mouthguard: [Decathlon Lisboa](https://www.google.com/maps/search/?api=1&query=Decathlon%20Lisboa&query_place_id=ChIJuzAZaHMzGQ0RB5VCV0oRtXQ), 09:30–22:00. [S] (2026-12-27)
 - Pickpockets work on public transport. Keep your passport and phone in a zipped inside pocket. [V] (2027-01-02)
 
@@ -588,7 +594,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 | Average January day in Lisbon | 14 / 8 °C | 10 of 31 days | 07:55 |
 
 - Averages for 1991–2020. The sunrise is for the event dates. [S] (2026-12-27)
-- Many older buildings have weak heating. `[U]`
+- Many older buildings have weak heating. [V] (2027-01-02)
 - We will add the forecast from about 4 January. [S] (2026-12-27)
 - What to pack: [S] (2026-08)
   > Warm layer for the walk and the warm-up
@@ -598,6 +604,12 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2026-06 | Couvert and tap water law | S | [DECO PROteste](https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/restaurantes-regras-cobranca-entradas-gelo-copos-agua); Decree-Law 10/2015, article 135 |
+| 2027-01-02 | Free entry for spectators, doors | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
+| 2027-01-02 | Shoes off the mats | S | IBJJF rules v6.1, 8.2.4 and Article 6 (6.3) |
+| 2027-01-02 | Lockers in the changing rooms | S | [Odivelas council rules for its sports halls](https://www.cm-odivelas.pt/cmodivelas/uploads/document/file/10839/regulamento_de_gestao_das_instalacoes_desportivas_municipais_de_odivelas.pdf), Article 39 |
+| 2027-01-02 | Taxi estimate: 13.8 km, 14–19 min, at 2.05 to start, 0.60 per km, 0.37 per min (0.56 at weekends) | U | [ECO](https://eco.sapo.pt/2026/11/03/taxis-ja-conhecem-tarifas-para-2027-e-terao-de-afinar-taximetros-ate-21-de-janeiro/) and Google Routes. Meters must change by 21 Jan |
+| 2027-01-02 | Metro fares, bank card and Zapping | S | [Metropolitano de Lisboa](https://www.metrolisboa.pt/2026/12/18/novas-tarifas-2027/) |
 | 2027-01-02 | Instagram pages of the seven academies | S | Six from the academy's or team's own website; Alliance from its Instagram listing |
 | 2027-01-02 | TheFork scores and up to 20 recent reviews each, for the six restaurants we found there | S | [TheFork, Odivelas](https://www.thefork.pt/restaurantes/odivelas-c669019) |
 | 2027-01-02 | Six restaurants: Google score × 2 is within 10% of the TheFork score, widest gap 0.6 points | V | Google Places API (New) and TheFork |
@@ -606,7 +618,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 | 2026-12-31 | Travel times for the added hotels and academies, for 14 Jan 2027 | S | Google Routes API |
 | 2026-12-31 | RIO21 and BPT Odivelas timetables | S | [rio21lisboa.com](https://www.rio21lisboa.com/); [bptodivelas.com](https://bptodivelas.com/) |
 | 2026-12-31 | Warm-up area, test scale, Friday weigh-in date, dates to know | V | 2026-12-31. The [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) has the Friday hours |
-| 2026-12-31 | Shoes, lockers, phone signal | U | 27 Google reviews of the hall read, none mentions them |
+| 2026-12-31 | Lockers, phone signal | U | 27 Google reviews of the hall read, none mentions them |
 | 2026-12-31 | Costs: London flights | S | [momondo London–Lisbon](https://www.momondo.co.uk/flights/london/lisbon): January returns around 131 pounds, typical range 74–150 |
 | 2026-12-31 | Costs: middle hotel price | S | Event-week prices in dollars a night: Hotel Alif 65 and Hotel 3K Europa 93 (trivago), Turim Ibéria 135, NH Campo Grande 144 |
 | 2026-12-31 | Lines marked V with this date, after a line-by-line review | V | 2026-12-31 |
