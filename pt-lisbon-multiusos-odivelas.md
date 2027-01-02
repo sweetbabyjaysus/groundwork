@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2027-01-02
-verification_summary: {V: 19, S: 86, U: 11}
+verification_summary: {V: 20, S: 85, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -549,7 +549,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 - Ask for the bill. It won't come until you do. [S] (2026-05)
 - Tips are small here. Locals round up or leave some change. [S] (2026-08)
 ### Phrases
-- Four useful phrases: [S] (2026-12-27)
+- Four useful phrases: [V] (2027-01-02)
   > Excuse me: Com licença
   > The bill, please: A conta, por favor
   > No, thank you (for the bread and olives): Não, obrigado (men) or obrigada (women)
