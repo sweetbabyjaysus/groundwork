@@ -78,8 +78,8 @@ M is the time of your first match. The times below count back from M.
 ### Metro and bus fares
 - Tap a contactless bank card or phone at the gate in any metro station. Zapping, which is credit on a €0.50 · US$1 navegante card, is a little cheaper per ride. [S] (2027-01-02)
 - Metro fares from 1 January 2027: [S] (2026-12)
-  > Single ride with a bank card: €1.99 · US$2.13
-  > Single ride with Zapping: €1.79 · US$1.91
+  > Single ride with a bank card: €1.99 · US$2
+  > Single ride with Zapping: €1.79 · US$2
   > 24-hour ticket, metro and Carris buses: €7.55 · US$8
 - The metro runs 06:30–01:00. The yellow line comes about every 4 min on weekday mornings, every 9 min at weekends, and up to every 12 min north of Campo Grande at midday. [S] (2026-12-27)
 - A new circular line, planned for early 2027, may change the yellow line. Check the route map in the week you fly. [S] (2026-11)
