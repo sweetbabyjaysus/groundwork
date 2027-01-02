@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2027-01-02
-verification_summary: {V: 18, S: 87, U: 11}
+verification_summary: {V: 19, S: 86, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -558,7 +558,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 - Tap water is safe to drink, and a restaurant will bring it if you ask. [S] (2026-08)
 - Some small businesses only take cash. [S] (2026-08)
 - Sports shop for tape, slides and a mouthguard: [Decathlon Lisboa](https://www.google.com/maps/search/?api=1&query=Decathlon%20Lisboa&query_place_id=ChIJuzAZaHMzGQ0RB5VCV0oRtXQ), 09:30–22:00. [S] (2026-12-27)
-- Pickpockets work on public transport. Keep your passport and phone in a zipped inside pocket. [S] (2026-08)
+- Pickpockets work on public transport. Keep your passport and phone in a zipped inside pocket. [V] (2027-01-02)
 
 ## 10. Costs
 An example: one competitor from London, 4 nights. These are quotes and our estimates, not money we spent. Checked bags are not included. `[U]`
