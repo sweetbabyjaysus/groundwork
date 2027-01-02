@@ -277,7 +277,10 @@ These are for the nights when you no longer need the venue. A taxi to the hall t
 Minimum requirements for a restaurant:
 > 4.3 or better on Google, with 250+ reviews
 
-- Bread, olives and cheese put on your table are not free. You pay for this couvert only if you asked for it or ate it. [V] (2027-01-02)
+- Many restaurants put bread, olives, paté or cheese on your table before you order. This is called the couvert, and it is not free. [V] (2027-01-02)
+  > Usually €1–5 · US$1–5 per item
+  > If you don't want it, say "Não queremos, obrigado" (women say "obrigada"): "We don't want it, thank you"
+  > You can also leave it untouched. You pay only for what you ask for or eat
 - [TheFork](https://www.thefork.com) is where people in Portugal book tables and leave reviews. Our links go to its booking pages. [S] (2027-01-02)
 - Many kitchens close from about 15:00 to 19:00. If you finish fighting at 16:00, look for "no break" below. [V] (2027-01-02)
 
@@ -560,7 +563,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 - Four useful phrases: [V] (2027-01-02)
   > Excuse me: Com licença
   > The bill, please: A conta, por favor
-  > No, thank you (for the bread and olives): Não, obrigado (men) or obrigada (women)
+  > No, thank you: Não, obrigado (men) or obrigada (women)
   > Where is the scale?: Onde está a balança?
 ### Shops and money
 - Tap water is safe to drink, and a restaurant will bring it if you ask. [V] (2027-01-02)
