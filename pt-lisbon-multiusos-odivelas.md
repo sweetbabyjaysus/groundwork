@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2027-01-02
-verification_summary: {V: 20, S: 85, U: 11}
+verification_summary: {V: 21, S: 83, U: 11}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -545,8 +545,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
 ### Local manners
 - Greet people with "bom dia" before noon and "boa tarde" after it. [S] (2026-08)
 - Don't start in Spanish. Most people you meet speak English, and Spanish can sound insensitive. [S] (2026-08)
-- A door marked PUXE means pull, not push. [S] (2026-12-27)
-- Ask for the bill. It won't come until you do. [S] (2026-05)
+- A door marked PUXE means pull, not push. [V] (2027-01-02)
 - Tips are small here. Locals round up or leave some change. [S] (2026-08)
 ### Phrases
 - Four useful phrases: [V] (2027-01-02)
