@@ -13,7 +13,7 @@ nearest_airport: "LIS (Lisbon Humberto Delgado)"
 currency: "EUR"
 timezone: "Europe/Lisbon"
 last_updated: 2027-01-02
-verification_summary: {V: 34, S: 73, U: 9}
+verification_summary: {V: 34, S: 75, U: 9}
 fx: {pair: EUR/USD, rate: 1.0695, date: 2026-12-24}
 ---
 
@@ -280,7 +280,8 @@ Minimum requirements for a restaurant:
 - Many restaurants put bread, olives, paté or cheese on your table before you order. This is called the couvert, and it is not free. [V] (2027-01-02)
   > Usually €1–5 · US$1–5 per item
   > If you don't want it, say "Não queremos, obrigado" (women say "obrigada"): "We don't want it, thank you"
-  > You can also leave it untouched. You pay only for what you ask for or eat
+  > You can also leave it untouched
+- By law, a restaurant can charge you for couvert only if you asked for it, ate it or opened it, such as a butter pack. The price must be on the price list, so check the bill. [S] (2026-06)
 - [TheFork](https://www.thefork.com) is where people in Portugal book tables and leave reviews. Our links go to its booking pages. [S] (2027-01-02)
 - Many kitchens close from about 15:00 to 19:00. If you finish fighting at 16:00, look for "no break" below. [V] (2027-01-02)
 
@@ -566,7 +567,7 @@ Some places that Google lists as "sauna" in Lisbon are adult venues. The ones be
   > No, thank you: Não, obrigado (men) or obrigada (women)
   > Where is the scale?: Onde está a balança?
 ### Shops and money
-- Tap water is safe to drink, and a restaurant will bring it if you ask. [V] (2027-01-02)
+- Tap water is safe to drink, and a restaurant will bring it if you ask. [V] (2027-01-02) It is free when you eat there. [S] (2026-06)
 - Some small businesses only take cash. [V] (2027-01-02)
 - Sports shop for tape, slides and a mouthguard: [Decathlon Lisboa](https://www.google.com/maps/search/?api=1&query=Decathlon%20Lisboa&query_place_id=ChIJuzAZaHMzGQ0RB5VCV0oRtXQ), 09:30–22:00. [S] (2026-12-27)
 - Pickpockets work on public transport. Keep your passport and phone in a zipped inside pocket. [V] (2027-01-02)
@@ -603,6 +604,7 @@ USD at 1.0695 dollars to the euro, 24 Dec 2026, and 1.27 dollars to the pound, 3
 ## 13. Sources & verification log
 | Date | Field | Tag | Source / verifier |
 |------|-------|-----|-------------------|
+| 2026-06 | Couvert and tap water law | S | [DECO PROteste](https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/restaurantes-regras-cobranca-entradas-gelo-copos-agua); Decree-Law 10/2015, article 135 |
 | 2027-01-02 | Free entry for spectators, doors | S | [IBJJF event page](https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027) |
 | 2027-01-02 | Shoes off the mats | S | IBJJF rules v6.1, 8.2.4 and Article 6 (6.3) |
 | 2027-01-02 | Lockers in the changing rooms | S | [Odivelas council rules for its sports halls](https://www.cm-odivelas.pt/cmodivelas/uploads/document/file/10839/regulamento_de_gestao_das_instalacoes_desportivas_municipais_de_odivelas.pdf), Article 39 |
